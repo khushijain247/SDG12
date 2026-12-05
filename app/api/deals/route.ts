@@ -3,22 +3,23 @@ import { createClient } from '@supabase/supabase-js';
 import { priceInventory } from '@/lib/pricing';
 import { todayIST } from '@/lib/time';
 
-// Always computed fresh: prices step down with the clock. The CDN may reuse a response for a few seconds only.
 export const dynamic = 'force-dynamic';
-const HEADERS = { 'Cache-Control': 'public, s-maxage=15, stale-while-revalidate=30' };
+const HEADERS = { 'Cache-Control': 'no-store' };
 
-// Public: prices computed on the server so cost prices are never sent to the browser.
 export async function GET() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!url || !key) return NextResponse.json({ error: 'Deals page not configured (SUPABASE_SERVICE_ROLE_KEY missing).' }, { status: 503 });
+  if (!url || !key) {
+    return NextResponse.json({ error: 'Deals page not configured (SUPABASE_SERVICE_ROLE_KEY missing).' }, { status: 503 });
+  }
 
   const sb = createClient(url, key, { auth: { persistSession: false } });
 
-  // Find stores, preferring one that actually has inventory
   const { data: stores, error: se } = await sb.from('stores').select('id,name,city').order('created_at', { ascending: false });
-  if (se) return NextResponse.json({ error: 'Could not load deals.' }, { status: 500 });
-  if (!stores || stores.length === 0) return NextResponse.json({ store: null, deals: [], updated: new Date().toISOString() }, { headers: HEADERS });
+  if (se) return NextResponse.json({ error: 'Could not load deals.', detail: se.message }, { status: 500 });
+  if (!stores || stores.length === 0) {
+    return NextResponse.json({ store: null, deals: [], updated: new Date().toISOString() }, { headers: HEADERS });
+  }
 
   let store = stores[0];
   for (const candidate of stores) {
@@ -33,12 +34,15 @@ export async function GET() {
     }
   }
 
+  const today = todayIST();
   const [p, b, s] = await Promise.all([
     sb.from('products').select('*').eq('store_id', store.id),
-    sb.from('batches').select('*').eq('store_id', store.id).gt('quantity', 0).gte('expiry_date', todayIST()),
+    sb.from('batches').select('*').eq('store_id', store.id).gt('quantity', 0).gte('expiry_date', today),
     sb.from('category_settings').select('*').eq('store_id', store.id),
   ]);
-  if (p.error || b.error || s.error) return NextResponse.json({ error: 'Could not load deals.' }, { status: 500 });
+  if (p.error || b.error || s.error) {
+    return NextResponse.json({ error: 'Could not load deals.' }, { status: 500 });
+  }
 
   const priced = priceInventory(
     (p.data ?? []).map((x) => ({ ...x, mrp: +x.mrp, unit_weight_kg: +x.unit_weight_kg })),
@@ -55,5 +59,18 @@ export async function GET() {
       expiry: d.expiry_date, hoursLeft: d.hoursLeft, left: d.quantity,
     }));
 
-  return NextResponse.json({ store: { name: store.name, city: store.city }, deals, updated: new Date().toISOString() }, { headers: HEADERS });
+  return NextResponse.json({
+    store: { id: store.id, name: store.name, city: store.city },
+    deals,
+    debug: {
+      storesCount: stores.length,
+      today,
+      productsCount: p.data?.length ?? 0,
+      batchesCount: b.data?.length ?? 0,
+      settingsCount: s.data?.length ?? 0,
+      pricedCount: priced.length,
+      samplePriced: priced[0] ? { status: priced[0].status, hoursLeft: priced[0].hoursLeft, result: priced[0].result } : null,
+    },
+    updated: new Date().toISOString(),
+  }, { headers: HEADERS });
 }
