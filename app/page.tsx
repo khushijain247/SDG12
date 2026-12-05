@@ -1,4 +1,5 @@
 'use client';
+export const dynamic = 'force-dynamic';
 // Dashboard (Stock) page. Put this file at: app/(app)/stock/page.tsx
 // Goal: a first-time user always sees what to do next, in plain words.
 import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
