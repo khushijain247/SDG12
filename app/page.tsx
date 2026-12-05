@@ -6,7 +6,7 @@ import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { supabase } from '@/lib/supabase';
-import { useStore } from '@/components/StoreContext';
+import { StoreProvider, useStore } from '@/components/StoreContext';
 import { CATEGORIES, inr, pct, type PricedBatch, type Status } from '@/lib/pricing';
 import { CategoryIcon, Basket, Leaf } from '@/components/Art';
 import { Sheet, daysLabel } from '@/components/ui';
@@ -351,5 +351,9 @@ function AdjustSheet({ batch, onClose, onDone }: { batch: PricedBatch | null; on
 }
 
 export default function StockPage() {
-  return <Suspense><StockInner /></Suspense>;
+  return (
+    <StoreProvider>
+      <Suspense><StockInner /></Suspense>
+    </StoreProvider>
+  );
 }
