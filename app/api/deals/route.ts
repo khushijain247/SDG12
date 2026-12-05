@@ -14,9 +14,24 @@ export async function GET() {
   if (!url || !key) return NextResponse.json({ error: 'Deals page not configured (SUPABASE_SERVICE_ROLE_KEY missing).' }, { status: 503 });
 
   const sb = createClient(url, key, { auth: { persistSession: false } });
-  const { data: store, error: se } = await sb.from('stores').select('id,name,city').order('created_at').limit(1).maybeSingle();
+
+  // Find stores, preferring one that actually has inventory
+  const { data: stores, error: se } = await sb.from('stores').select('id,name,city').order('created_at', { ascending: false });
   if (se) return NextResponse.json({ error: 'Could not load deals.' }, { status: 500 });
-  if (!store) return NextResponse.json({ store: null, deals: [], updated: new Date().toISOString() }, { headers: HEADERS });
+  if (!stores || stores.length === 0) return NextResponse.json({ store: null, deals: [], updated: new Date().toISOString() }, { headers: HEADERS });
+
+  let store = stores[0];
+  for (const candidate of stores) {
+    const { count } = await sb
+      .from('batches')
+      .select('id', { count: 'exact', head: true })
+      .eq('store_id', candidate.id)
+      .gt('quantity', 0);
+    if ((count ?? 0) > 0) {
+      store = candidate;
+      break;
+    }
+  }
 
   const [p, b, s] = await Promise.all([
     sb.from('products').select('*').eq('store_id', store.id),
