@@ -1,9 +1,0 @@
-{
-  "name": "Save Food",
-  "short_name": "Save Food",
-  "start_url": "/stock",
-  "display": "standalone",
-  "background_color": "#FBF8F2",
-  "theme_color": "#5F6F3A",
-  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
-}
