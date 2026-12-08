@@ -1,0 +1,58 @@
+dl.kicker|Today’s deals|आज के ऑफ़र|ಇಂದಿನ ಕೊಡುಗೆಗಳು
+dl.fresh|Fresh food deals|ताज़ा खाने के ऑफ़र|ತಾಜಾ ಆಹಾರ ಕೊಡುಗೆಗಳು
+dl.intro|Good food close to its date, now at a lower price so it gets eaten instead of thrown away.|तारीख़ के करीब अच्छा खाना, अब कम दाम पर, ताकि वह फेंका न जाए, खाया जाए।|ದಿನಾಂಕ ಹತ್ತಿರದ ಒಳ್ಳೆಯ ಆಹಾರ, ಈಗ ಕಡಿಮೆ ಬೆಲೆಗೆ, ಎಸೆಯುವ ಬದಲು ತಿನ್ನಲಾಗುತ್ತದೆ.
+dl.shop.pick|Choose a shop|दुकान चुनें|ಅಂಗಡಿ ಆರಿಸಿ
+dl.error|Couldn’t load the deals. Please try again.|ऑफ़र लोड नहीं हो सके। कृपया फिर कोशिश करें।|ಕೊಡುಗೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+dl.noShops.title|No shops yet|अभी कोई दुकान नहीं|ಇನ್ನೂ ಯಾವುದೇ ಅಂಗಡಿ ಇಲ್ಲ
+dl.noShops.body|Shops appear here once they add stock and choose to be public.|दुकानें स्टॉक जोड़ने और सार्वजनिक होने का विकल्प चुनने के बाद यहाँ दिखेंगी।|ಅಂಗಡಿಗಳು ಸ್ಟಾಕ್ ಸೇರಿಸಿ ಸಾರ್ವಜನಿಕವಾಗಲು ಆರಿಸಿದ ನಂತರ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+dl.tab.deals|Deals|ऑफ़र|ಕೊಡುಗೆಗಳು
+dl.tab.all|Everything on the shelf|शेल्फ़ पर सब कुछ|ಶೆಲ್ಫ್‌ನಲ್ಲಿರುವ ಎಲ್ಲವೂ
+dl.empty.deals.title|No discounts right now|अभी कोई छूट नहीं|ಈಗ ಯಾವುದೇ ರಿಯಾಯಿತಿ ಇಲ್ಲ
+dl.empty.deals.body|The shop has {n} items on the shelf. Prices drop as dates get close. Tap “Everything on the shelf” to see them all.|दुकान की शेल्फ़ पर {n} चीज़ें हैं। तारीख़ पास आने पर दाम घटते हैं। सब देखने के लिए “शेल्फ़ पर सब कुछ” दबाएँ।|ಅಂಗಡಿಯ ಶೆಲ್ಫ್‌ನಲ್ಲಿ {n} ವಸ್ತುಗಳಿವೆ. ದಿನಾಂಕ ಹತ್ತಿರವಾದಂತೆ ಬೆಲೆ ಇಳಿಯುತ್ತದೆ. ಎಲ್ಲವನ್ನೂ ನೋಡಲು “ಶೆಲ್ಫ್‌ನಲ್ಲಿರುವ ಎಲ್ಲವೂ” ಒತ್ತಿ.
+dl.empty.all.title|Nothing on the shelf right now|अभी शेल्फ़ पर कुछ नहीं|ಈಗ ಶೆಲ್ಫ್‌ನಲ್ಲಿ ಏನೂ ಇಲ್ಲ
+dl.empty.all.body|Check back soon. The shop adds new items every day.|जल्दी फिर देखें। दुकान हर दिन नई चीज़ें जोड़ती है।|ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ನೋಡಿ. ಅಂಗಡಿ ಪ್ರತಿದಿನ ಹೊಸ ವಸ್ತುಗಳನ್ನು ಸೇರಿಸುತ್ತದೆ.
+dl.left|{n} left|{n} बचे हैं|{n} ಉಳಿದಿವೆ
+dl.dropsIn|price drops in about {n} days|दाम लगभग {n} दिन में घटेगा|ಬೆಲೆ ಸುಮಾರು {n} ದಿನಗಳಲ್ಲಿ ಇಳಿಯುತ್ತದೆ
+dl.dropsSoon|price drops soon|दाम जल्द घटेगा|ಬೆಲೆ ಶೀಘ್ರದಲ್ಲೇ ಇಳಿಯುತ್ತದೆ
+dl.how|How to buy: visit the shop and ask for the item. Prices are for today and can change tomorrow. Stock is limited. Prices never go above the printed price, and expired food is never sold.|कैसे खरीदें: दुकान पर जाएँ और चीज़ माँगें। दाम आज के हैं और कल बदल सकते हैं। स्टॉक सीमित है। दाम छपे दाम से ऊपर कभी नहीं जाते और एक्सपायर खाना कभी नहीं बिकता।|ಖರೀದಿಸುವ ವಿಧಾನ: ಅಂಗಡಿಗೆ ಭೇಟಿ ನೀಡಿ ವಸ್ತು ಕೇಳಿ. ಬೆಲೆಗಳು ಇಂದಿನವು, ನಾಳೆ ಬದಲಾಗಬಹುದು. ಸ್ಟಾಕ್ ಸೀಮಿತ. ಬೆಲೆ ಮುದ್ರಿತ ಬೆಲೆಯನ್ನು ಮೀರುವುದಿಲ್ಲ, ಅವಧಿ ಮುಗಿದ ಆಹಾರ ಎಂದಿಗೂ ಮಾರಾಟವಾಗುವುದಿಲ್ಲ.
+dl.contact.title|Shop contact details|दुकान का संपर्क|ಅಂಗಡಿ ಸಂಪರ್ಕ ವಿವರಗಳು
+dl.contact.where|Where|कहाँ|ಎಲ್ಲಿ
+dl.contact.open|Open|खुला|ತೆರೆದಿರುವ ಸಮಯ
+dl.contact.phone|Phone|फ़ोन|ಫೋನ್
+dl.dist|{d} away|{d} दूर|{d} ದೂರ
+dl.call|Call the shop|दुकान को फ़ोन करें|ಅಂಗಡಿಗೆ ಕರೆ ಮಾಡಿ
+dl.locate|How far is it from me?|यह मुझसे कितनी दूर है?|ಇದು ನನ್ನಿಂದ ಎಷ್ಟು ದೂರ?
+dl.locating|Finding you…|आपको ढूँढ रहे हैं…|ನಿಮ್ಮನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+dl.locate.denied|Location is blocked. Allow location access in your browser settings to see distances.|लोकेशन बंद है। दूरी देखने के लिए ब्राउज़र सेटिंग में लोकेशन की अनुमति दें।|ಸ್ಥಳ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ದೂರ ನೋಡಲು ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಸ್ಥಳ ಅನುಮತಿಸಿ.
+dl.locate.fail|Couldn’t find your location. Please try again.|आपकी लोकेशन नहीं मिल सकी। कृपया फिर कोशिश करें।|ನಿಮ್ಮ ಸ್ಥಳ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+dl.map|Map showing the shop|दुकान दिखाता नक्शा|ಅಂಗಡಿ ತೋರಿಸುವ ನಕ್ಷೆ
+dl.search.ph|Search for milk, bread, rice…|दूध, ब्रेड, चावल खोजें…|ಹಾಲು, ಬ್ರೆಡ್, ಅಕ್ಕಿ ಹುಡುಕಿ…
+dl.search.label|Search for a product|कोई प्रोडक्ट खोजें|ಉತ್ಪನ್ನ ಹುಡುಕಿ
+dl.search.clear|Clear|साफ़ करें|ತೆರವುಗೊಳಿಸಿ
+dl.search.results|{n} results in all shops, cheapest first|सभी दुकानों में {n} नतीजे, सबसे सस्ता पहले|ಎಲ್ಲಾ ಅಂಗಡಿಗಳಲ್ಲಿ {n} ಫಲಿತಾಂಶಗಳು, ಅಗ್ಗದ್ದು ಮೊದಲು
+dl.search.none|Nothing matched “{q}”. Try another word.|“{q}” से कुछ नहीं मिला। कोई और शब्द आज़माएँ।|“{q}” ಗೆ ಏನೂ ಹೊಂದಲಿಲ್ಲ. ಬೇರೆ ಪದ ಪ್ರಯತ್ನಿಸಿ.
+dl.search.shop|See this shop|यह दुकान देखें|ಈ ಅಂಗಡಿ ನೋಡಿ
+dl.sort.label|Sort by|ऐसे क्रम में|ಹೀಗೆ ವಿಂಗಡಿಸಿ
+dl.sort.soon|Ending soonest|सबसे जल्दी खत्म होने वाले|ಬೇಗ ಮುಗಿಯುವವು
+dl.sort.low|Price: low to high|दाम: कम से ज़्यादा|ಬೆಲೆ: ಕಡಿಮೆಯಿಂದ ಹೆಚ್ಚು
+dl.sort.disc|Biggest discount|सबसे ज़्यादा छूट|ಹೆಚ್ಚಿನ ರಿಯಾಯಿತಿ
+dl.sort.name|Name A–Z|नाम A–Z|ಹೆಸರು A–Z
+dl.cat.all|All types|सभी प्रकार|ಎಲ್ಲಾ ಪ್ರಕಾರಗಳು
+ocr.reading|Reading… {pct}%|पढ़ रहे हैं… {pct}%|ಓದಲಾಗುತ್ತಿದೆ… {pct}%
+ocr.tips|Tip: hold the phone steady, fill the picture with the date, and use good light. The first read can take 10–20 seconds.|सुझाव: फ़ोन स्थिर रखें, तस्वीर में तारीख़ ही भरें और अच्छी रोशनी रखें। पहली बार पढ़ने में 10–20 सेकंड लग सकते हैं।|ಸಲಹೆ: ಫೋನ್ ಸ್ಥಿರವಾಗಿ ಹಿಡಿಯಿರಿ, ಚಿತ್ರದಲ್ಲಿ ದಿನಾಂಕವೇ ತುಂಬಿರಲಿ, ಒಳ್ಳೆಯ ಬೆಳಕು ಬಳಸಿ. ಮೊದಲ ಓದಿಗೆ 10–20 ಸೆಕೆಂಡ್ ಬೇಕಾಗಬಹುದು.
+ocr.saw|We could read: “{text}”|हम यह पढ़ पाए: “{text}”|ನಮಗೆ ಓದಲು ಸಾಧ್ಯವಾದದ್ದು: “{text}”
+ocr.sawNothing|We couldn’t read any text. Try again closer to the date.|हम कोई लिखावट नहीं पढ़ पाए। तारीख़ के और पास से फिर कोशिश करें।|ಯಾವುದೇ ಬರಹ ಓದಲಾಗಲಿಲ್ಲ. ದಿನಾಂಕದ ಹತ್ತಿರದಿಂದ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+ocr.low|We think it says {date}, but we’re not sure. Please check the pack.|हमें लगता है यह {date} है, पर पक्का नहीं। कृपया पैक देखकर जाँचें।|ಇದು {date} ಎಂದು ನಮಗೆ ಅನಿಸುತ್ತದೆ, ಆದರೆ ಖಚಿತವಿಲ್ಲ. ದಯವಿಟ್ಟು ಪ್ಯಾಕ್ ಪರಿಶೀಲಿಸಿ.
+ocr.offline|No internet, and the photo reader needs it the first time. Please pick the date yourself.|इंटरनेट नहीं है, और फ़ोटो रीडर को पहली बार इसकी ज़रूरत होती है। कृपया तारीख़ खुद चुनें।|ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ, ಮೊದಲ ಬಾರಿ ಫೋಟೋ ರೀಡರ್‌ಗೆ ಅದು ಬೇಕು. ದಯವಿಟ್ಟು ದಿನಾಂಕವನ್ನು ನೀವೇ ಆರಿಸಿ.
+s.weightHint|Used for “kg saved”. We fill it from the pack size when we can.|“बचाए किलो” के लिए इस्तेमाल होता है। हो सके तो हम इसे पैक साइज़ से भर देते हैं।|“ಉಳಿಸಿದ ಕಿಲೋ” ಗಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ. ಸಾಧ್ಯವಾದರೆ ಪ್ಯಾಕ್ ಗಾತ್ರದಿಂದ ನಾವೇ ತುಂಬುತ್ತೇವೆ.
+d.stuck.title|Some items may not sell in time|कुछ चीज़ें समय पर नहीं बिक सकतीं|ಕೆಲವು ವಸ್ತುಗಳು ಸಮಯಕ್ಕೆ ಮಾರಾಟವಾಗದಿರಬಹುದು
+d.stuck.body|{names} are close to expiry. Consider a bigger discount or donating them.|{names} एक्सपायरी के पास हैं। ज़्यादा छूट देने या दान करने पर विचार करें।|{names} ಅವಧಿ ಮುಗಿಯುವ ಹತ್ತಿರವಿವೆ. ಹೆಚ್ಚು ರಿಯಾಯಿತಿ ನೀಡುವುದನ್ನು ಅಥವಾ ದಾನ ಮಾಡುವುದನ್ನು ಪರಿಗಣಿಸಿ.
+d.stuck.cta|Review prices|कीमतें देखें|ಬೆಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ
+err.lastOwner|A shop needs at least one owner.|एक दुकान में कम से कम एक मालिक होना ज़रूरी है।|ಒಂದು ಅಂಗಡಿಗೆ ಕನಿಷ್ಠ ಒಬ್ಬ ಮಾಲೀಕ ಬೇಕು.
+login.intent.q|What are you?|आप कौन हैं?|ನೀವು ಯಾರು?
+login.intent.owner|I run a shop|मैं दुकान चलाता/चलाती हूँ|ನಾನು ಅಂಗಡಿ ನಡೆಸುತ್ತೇನೆ
+login.intent.ownerHelp|You get your own shop with its own stock and settings.|आपको अपनी दुकान मिलेगी, अपने स्टॉक और सेटिंग्स के साथ।|ನಿಮಗೆ ನಿಮ್ಮದೇ ಸ್ಟಾಕ್ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್ಸ್ ಇರುವ ಅಂಗಡಿ ಸಿಗುತ್ತದೆ.
+login.intent.staff|I work at a shop that already uses Save Food|मैं ऐसी दुकान में काम करता/करती हूँ जो Save Food इस्तेमाल करती है|ನಾನು ಈಗಾಗಲೇ Save Food ಬಳಸುವ ಅಂಗಡಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ
+login.intent.staffHelp|Use the email your owner invited. They add you in Settings → Team.|मालिक ने जिस ईमेल को बुलाया उसका इस्तेमाल करें। वे आपको सेटिंग्स → टीम में जोड़ते हैं।|ಮಾಲೀಕರು ಆಹ್ವಾನಿಸಿದ ಇಮೇಲ್ ಬಳಸಿ. ಅವರು ನಿಮ್ಮನ್ನು ಸೆಟ್ಟಿಂಗ್ಸ್ → ತಂಡದಲ್ಲಿ ಸೇರಿಸುತ್ತಾರೆ.
+login.intent.need|Please choose whether you run a shop or work at one.|कृपया चुनें कि आप दुकान चलाते हैं या किसी दुकान में काम करते हैं।|ನೀವು ಅಂಗಡಿ ನಡೆಸುತ್ತೀರಾ ಅಥವಾ ಕೆಲಸ ಮಾಡುತ್ತೀರಾ ಎಂದು ಆರಿಸಿ.
+noaccess.startShop|I actually run my own shop: start it|मैं तो अपनी दुकान चलाता/चलाती हूँ: उसे शुरू करें|ನಾನು ನನ್ನದೇ ಅಂಗಡಿ ನಡೆಸುತ್ತೇನೆ: ಅದನ್ನು ಪ್ರಾರಂಭಿಸಿ

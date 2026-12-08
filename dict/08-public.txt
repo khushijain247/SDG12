@@ -1,0 +1,65 @@
+hm.kicker|For small grocers · less food wasted|छोटे दुकानदारों के लिए · कम खाना बर्बाद|ಸಣ್ಣ ಅಂಗಡಿಯವರಿಗಾಗಿ · ಕಡಿಮೆ ಆಹಾರ ವ್ಯರ್ಥ
+hm.title1|Sell food,|खाना बेचें,|ಆಹಾರ ಮಾರಿ,
+hm.title2|not waste.|बर्बाद नहीं।|ವ್ಯರ್ಥ ಮಾಡಬೇಡಿ.
+hm.sub|Add your stock with your phone camera. The app watches the expiry dates and tells you when to lower the price, so food gets sold instead of thrown away.|फ़ोन के कैमरे से अपना स्टॉक जोड़ें। ऐप एक्सपायरी तारीख़ों पर नज़र रखता है और बताता है कब दाम घटाना है, ताकि खाना फेंकने की जगह बिक जाए।|ಫೋನ್ ಕ್ಯಾಮೆರಾದಿಂದ ನಿಮ್ಮ ಸ್ಟಾಕ್ ಸೇರಿಸಿ. ಆ್ಯಪ್ ಅವಧಿ ದಿನಾಂಕಗಳನ್ನು ಗಮನಿಸಿ ಯಾವಾಗ ಬೆಲೆ ಇಳಿಸಬೇಕು ಎಂದು ಹೇಳುತ್ತದೆ, ಆಹಾರ ಎಸೆಯುವ ಬದಲು ಮಾರಾಟವಾಗುತ್ತದೆ.
+hm.cta.staff|Shop owner or staff: sign in|दुकान मालिक या स्टाफ़: साइन इन करें|ಅಂಗಡಿ ಮಾಲೀಕ ಅಥವಾ ಸಿಬ್ಬಂದಿ: ಸೈನ್ ಇನ್ ಮಾಡಿ
+hm.cta.deals|Looking for a deal?|ऑफ़र ढूँढ रहे हैं?|ಕೊಡುಗೆ ಹುಡುಕುತ್ತಿದ್ದೀರಾ?
+hm.how|How it works|यह कैसे काम करता है|ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ
+hm.h1.t|Add your stock|अपना स्टॉक जोड़ें|ನಿಮ್ಮ ಸ್ಟಾಕ್ ಸೇರಿಸಿ
+hm.h1.d|Scan the barcode with your phone and check the expiry date. It takes about a minute.|फ़ोन से बारकोड स्कैन करें और एक्सपायरी तारीख़ जाँचें। इसमें करीब एक मिनट लगता है।|ಫೋನ್‌ನಿಂದ ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಮತ್ತು ಅವಧಿ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ. ಸುಮಾರು ಒಂದು ನಿಮಿಷ ಸಾಕು.
+hm.h2.t|Prices drop on their own|दाम अपने-आप घटते हैं|ಬೆಲೆ ತಾನಾಗಿಯೇ ಇಳಿಯುತ್ತದೆ
+hm.h2.d|As a date gets close, the app suggests a lower price. You stay in control and can set any price yourself.|तारीख़ पास आने पर ऐप कम दाम सुझाता है। नियंत्रण आपके पास रहता है, आप कोई भी दाम खुद तय कर सकते हैं।|ದಿನಾಂಕ ಹತ್ತಿರವಾದಂತೆ ಆ್ಯಪ್ ಕಡಿಮೆ ಬೆಲೆ ಸೂಚಿಸುತ್ತದೆ. ನಿಯಂತ್ರಣ ನಿಮ್ಮ ಕೈಯಲ್ಲಿದೆ, ನೀವೇ ಯಾವುದೇ ಬೆಲೆ ನಿಗದಿಪಡಿಸಬಹುದು.
+hm.h3.t|See what you saved|देखें आपने क्या बचाया|ನೀವು ಏನು ಉಳಿಸಿದಿರಿ ನೋಡಿ
+hm.h3.d|Items sold, kilograms of food saved and money earned back, all counted for you.|बिकी चीज़ें, बचाया गया खाना (किलो में) और वापस मिली कमाई, सब आपके लिए गिना जाता है।|ಮಾರಾಟವಾದ ವಸ್ತುಗಳು, ಉಳಿಸಿದ ಆಹಾರ (ಕಿಲೋ) ಮತ್ತು ಮರಳಿ ಗಳಿಸಿದ ಹಣ, ಎಲ್ಲವನ್ನೂ ನಿಮಗಾಗಿ ಎಣಿಸಲಾಗುತ್ತದೆ.
+hm.guide|Read the full step-by-step guide|पूरी चरण-दर-चरण गाइड पढ़ें|ಸಂಪೂರ್ಣ ಹಂತ-ಹಂತದ ಮಾರ್ಗದರ್ಶಿ ಓದಿ
+hm.faq|Common questions|आम सवाल|ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು
+hm.live|What we’ve saved so far|अब तक हमने क्या बचाया|ಇಲ್ಲಿಯವರೆಗೆ ನಾವು ಏನು ಉಳಿಸಿದ್ದೇವೆ
+hm.live.items|items sold or donated instead of thrown away|फेंकने की जगह बेची या दान की गई चीज़ें|ಎಸೆಯುವ ಬದಲು ಮಾರಾಟ ಅಥವಾ ದಾನ ಮಾಡಿದ ವಸ್ತುಗಳು
+hm.live.kg|of food saved from the bin|कचरे से बचाया खाना|ಕಸದ ತೊಟ್ಟಿಯಿಂದ ಉಳಿಸಿದ ಆಹಾರ
+hm.live.money|earned back from discounted sales|छूट वाली बिक्री से वापस कमाई|ರಿಯಾಯಿತಿ ಮಾರಾಟದಿಂದ ಮರಳಿ ಗಳಿಸಿದ್ದು
+hm.live.more|See the full numbers|पूरे आँकड़े देखें|ಪೂರ್ಣ ಅಂಕಿಅಂಶಗಳನ್ನು ನೋಡಿ
+hp.title|How Save Food works|Save Food कैसे काम करता है|Save Food ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ
+hp.sub|Everything you need, in plain words.|आपकी ज़रूरत की हर बात, आसान शब्दों में।|ನಿಮಗೆ ಬೇಕಾದ ಎಲ್ಲವೂ, ಸರಳ ಮಾತುಗಳಲ್ಲಿ.
+hp.start|Getting started|शुरू करना|ಪ್ರಾರಂಭಿಸುವುದು
+hp.open|Open my store|मेरी दुकान खोलें|ನನ್ನ ಅಂಗಡಿ ತೆರೆಯಿರಿ
+hp.labels|What the labels mean|लेबल का मतलब|ಲೇಬಲ್‌ಗಳ ಅರ್ಥ
+hp.qa|Questions|सवाल|ಪ್ರಶ್ನೆಗಳು
+hp.s1.t|Create your account|अपना अकाउंट बनाएँ|ನಿಮ್ಮ ಖಾತೆ ರಚಿಸಿ
+hp.s1.d|Tap “Shop owner or staff: sign in”, then “New here? Create an account”. Choose “I run a shop” to set up your own shop, or the staff option to join one.|“दुकान मालिक या स्टाफ़: साइन इन करें” दबाएँ, फिर “नए हैं? अकाउंट बनाएँ”। अपनी दुकान बनाने के लिए “मैं दुकान चलाता/चलाती हूँ” चुनें, या किसी दुकान से जुड़ने के लिए स्टाफ़ वाला विकल्प।|“ಅಂಗಡಿ ಮಾಲೀಕ ಅಥವಾ ಸಿಬ್ಬಂದಿ: ಸೈನ್ ಇನ್” ಒತ್ತಿ, ನಂತರ “ಹೊಸಬರೇ? ಖಾತೆ ರಚಿಸಿ”. ನಿಮ್ಮದೇ ಅಂಗಡಿ ಮಾಡಲು “ನಾನು ಅಂಗಡಿ ನಡೆಸುತ್ತೇನೆ” ಆರಿಸಿ, ಅಥವಾ ಸೇರಲು ಸಿಬ್ಬಂದಿ ಆಯ್ಕೆ.
+hp.s2.t|Add your first product|अपना पहला प्रोडक्ट जोड़ें|ನಿಮ್ಮ ಮೊದಲ ಉತ್ಪನ್ನ ಸೇರಿಸಿ
+hp.s2.d|Tap “Scan”, then “Scan the barcode” and point your phone at the pack. No barcode? Tap “Type it in”.|“स्कैन” दबाएँ, फिर “बारकोड स्कैन करें” और फ़ोन को पैक की ओर करें। बारकोड नहीं है? “हाथ से लिखें” दबाएँ।|“ಸ್ಕ್ಯಾನ್” ಒತ್ತಿ, ನಂತರ “ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ” ಮತ್ತು ಫೋನ್ ಅನ್ನು ಪ್ಯಾಕ್ ಕಡೆಗೆ ಹಿಡಿಯಿರಿ. ಬಾರ್‌ಕೋಡ್ ಇಲ್ಲವೇ? “ಕೈಯಿಂದ ಟೈಪ್ ಮಾಡಿ” ಒತ್ತಿ.
+hp.s3.t|Check the expiry date|एक्सपायरी तारीख़ जाँचें|ಅವಧಿ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ
+hp.s3.d|Pick the date printed on the pack, or tap “Read from photo” and take a close, well-lit picture of the date. Check it twice: everything else depends on this date.|पैक पर छपी तारीख़ चुनें, या “फ़ोटो से पढ़ें” दबाकर तारीख़ की पास से, अच्छी रोशनी में फ़ोटो लें। दो बार जाँचें: बाकी सब कुछ इसी तारीख़ पर निर्भर है।|ಪ್ಯಾಕ್‌ನಲ್ಲಿ ಮುದ್ರಿತ ದಿನಾಂಕ ಆರಿಸಿ, ಅಥವಾ “ಫೋಟೋದಿಂದ ಓದಿ” ಒತ್ತಿ ದಿನಾಂಕದ ಹತ್ತಿರದ, ಚೆನ್ನಾಗಿ ಬೆಳಕಿರುವ ಚಿತ್ರ ತೆಗೆಯಿರಿ. ಎರಡು ಬಾರಿ ಪರಿಶೀಲಿಸಿ: ಉಳಿದೆಲ್ಲವೂ ಈ ದಿನಾಂಕವನ್ನು ಅವಲಂಬಿಸಿದೆ.
+hp.s4.t|Save|सहेजें|ಉಳಿಸಿ
+hp.s4.d|Prices drop on their own as the date gets close. You don’t need to do anything else.|तारीख़ पास आने पर दाम अपने-आप घटते हैं। आपको और कुछ नहीं करना है।|ದಿನಾಂಕ ಹತ್ತಿರವಾದಂತೆ ಬೆಲೆ ತಾನಾಗಿಯೇ ಇಳಿಯುತ್ತದೆ. ನೀವು ಬೇರೇನೂ ಮಾಡಬೇಕಿಲ್ಲ.
+hp.s5.t|Check the Stock page every morning|हर सुबह स्टॉक पेज देखें|ಪ್ರತಿ ಬೆಳಿಗ್ಗೆ ಸ್ಟಾಕ್ ಪುಟ ನೋಡಿ
+hp.s5.d|It lists what has expired, what expires today and which price labels to change.|उसमें दिखता है क्या एक्सपायर हो गया, आज क्या होगा और कौन-से दाम के लेबल बदलने हैं।|ಏನು ಅವಧಿ ಮುಗಿದಿದೆ, ಇಂದು ಏನು ಮುಗಿಯುತ್ತದೆ ಮತ್ತು ಯಾವ ಬೆಲೆ ಲೇಬಲ್ ಬದಲಿಸಬೇಕು ಎಂದು ಅದು ತೋರಿಸುತ್ತದೆ.
+hp.s6.t|Record what happens|जो होता है उसे दर्ज करें|ಏನಾಗುತ್ತದೆ ಎಂದು ದಾಖಲಿಸಿ
+hp.s6.d|Tap an item and choose Sold, Donated, Damaged or Thrown away. Made a mistake? Tap Undo right away.|किसी चीज़ पर दबाएँ और बिका, दान किया, खराब या फेंका चुनें। गलती हो गई? तुरंत “वापस” दबाएँ।|ವಸ್ತುವನ್ನು ಒತ್ತಿ ಮಾರಾಟ, ದಾನ, ಹಾಳಾದದ್ದು ಅಥವಾ ಎಸೆದದ್ದು ಆರಿಸಿ. ತಪ್ಪಾಯಿತೇ? ತಕ್ಷಣ ರದ್ದುಮಾಡಿ ಒತ್ತಿ.
+hp.l.fresh|Plenty of time left. Full price.|काफ़ी समय बाकी है। पूरा दाम।|ಸಾಕಷ್ಟು ಸಮಯ ಇದೆ. ಪೂರ್ಣ ಬೆಲೆ.
+hp.l.soon|The price will drop soon.|दाम जल्द घटेगा।|ಬೆಲೆ ಶೀಘ್ರದಲ್ಲೇ ಇಳಿಯುತ್ತದೆ.
+hp.l.disc|The price has dropped. Update the shelf label.|दाम घट गया है। शेल्फ़ का लेबल बदलें।|ಬೆಲೆ ಇಳಿದಿದೆ. ಶೆಲ್ಫ್ ಲೇಬಲ್ ಬದಲಿಸಿ.
+hp.l.last|Sell today at the lower price, or donate.|आज कम दाम पर बेचें, या दान करें।|ಇಂದೇ ಕಡಿಮೆ ಬೆಲೆಗೆ ಮಾರಿ, ಅಥವಾ ದಾನ ಮಾಡಿ.
+hp.l.exp|Take it off the shelf. It can’t be sold.|इसे शेल्फ़ से हटा दें। यह बेचा नहीं जा सकता।|ಇದನ್ನು ಶೆಲ್ಫ್‌ನಿಂದ ತೆಗೆಯಿರಿ. ಇದನ್ನು ಮಾರಾಟ ಮಾಡಲಾಗದು.
+hp.q1|Do I need special equipment?|क्या मुझे कोई खास उपकरण चाहिए?|ನನಗೆ ವಿಶೇಷ ಉಪಕರಣ ಬೇಕೇ?
+hp.a1|No. A normal phone with a camera is enough. You can also type products in by hand.|नहीं। कैमरे वाला सामान्य फ़ोन काफ़ी है। आप प्रोडक्ट हाथ से भी लिख सकते हैं।|ಇಲ್ಲ. ಕ್ಯಾಮೆರಾ ಇರುವ ಸಾಮಾನ್ಯ ಫೋನ್ ಸಾಕು. ಉತ್ಪನ್ನಗಳನ್ನು ಕೈಯಿಂದಲೂ ಟೈಪ್ ಮಾಡಬಹುದು.
+hp.q2|How are prices worked out?|दाम कैसे तय होते हैं?|ಬೆಲೆ ಹೇಗೆ ನಿರ್ಧಾರವಾಗುತ್ತದೆ?
+hp.a2|Each food type has a start time and a biggest discount. The closer the expiry date, the bigger the discount. The price never goes above the printed price or below what you paid, unless you set a lower limit. Owners can change this in Settings, which shows a live example.|हर तरह के खाने की एक शुरुआत का समय और अधिकतम छूट होती है। एक्सपायरी जितनी पास, छूट उतनी ज़्यादा। दाम छपे दाम से ऊपर या आपकी लागत से नीचे नहीं जाता, जब तक आप कम सीमा न रखें। मालिक सेटिंग्स में इसे बदल सकते हैं, जहाँ लाइव उदाहरण दिखता है।|ಪ್ರತಿ ಆಹಾರ ಪ್ರಕಾರಕ್ಕೆ ಆರಂಭದ ಸಮಯ ಮತ್ತು ಗರಿಷ್ಠ ರಿಯಾಯಿತಿ ಇರುತ್ತದೆ. ಅವಧಿ ದಿನಾಂಕ ಹತ್ತಿರವಾದಷ್ಟು ರಿಯಾಯಿತಿ ಹೆಚ್ಚು. ಬೆಲೆ ಮುದ್ರಿತ ಬೆಲೆಯನ್ನು ಮೀರುವುದಿಲ್ಲ, ನೀವು ಕೊಟ್ಟ ಬೆಲೆಗಿಂತ ಕಡಿಮೆಯಾಗುವುದಿಲ್ಲ, ನೀವು ಕಡಿಮೆ ಮಿತಿ ಇಡದ ಹೊರತು. ಮಾಲೀಕರು ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಇದನ್ನು ಬದಲಿಸಬಹುದು, ಅಲ್ಲಿ ಲೈವ್ ಉದಾಹರಣೆ ಕಾಣುತ್ತದೆ.
+hp.q3|I tapped “Sold” by mistake. Can I fix it?|मैंने गलती से “बिका” दबा दिया। क्या ठीक हो सकता है?|ನಾನು ತಪ್ಪಾಗಿ “ಮಾರಾಟ” ಒತ್ತಿದೆ. ಸರಿಪಡಿಸಬಹುದೇ?
+hp.a3|Yes. Tap Undo in the dark message at the bottom for a few seconds after you record it. The items go back on your shelf.|हाँ। दर्ज करने के बाद कुछ सेकंड तक नीचे दिखने वाले गहरे संदेश में “वापस” दबाएँ। चीज़ें शेल्फ़ पर वापस आ जाती हैं।|ಹೌದು. ದಾಖಲಿಸಿದ ನಂತರ ಕೆಲವು ಸೆಕೆಂಡ್ ಕೆಳಗೆ ಕಾಣುವ ಗಾಢ ಸಂದೇಶದಲ್ಲಿ “ರದ್ದುಮಾಡಿ” ಒತ್ತಿ. ವಸ್ತುಗಳು ಶೆಲ್ಫ್‌ಗೆ ಮರಳುತ್ತವೆ.
+hp.q4|What if my internet stops?|इंटरनेट बंद हो जाए तो क्या करें?|ಇಂಟರ್ನೆಟ್ ನಿಂತರೆ ಏನು ಮಾಡಬೇಕು?
+hp.a4|Keep working. Sales are saved on your phone and uploaded by themselves when the internet is back. Adding new products needs internet.|काम जारी रखें। बिक्री आपके फ़ोन में सहेजी जाती है और इंटरनेट आने पर अपने-आप अपलोड हो जाती है। नए प्रोडक्ट जोड़ने के लिए इंटरनेट चाहिए।|ಕೆಲಸ ಮುಂದುವರಿಸಿ. ಮಾರಾಟ ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಬಂದಾಗ ತಾನಾಗಿ ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತದೆ. ಹೊಸ ಉತ್ಪನ್ನ ಸೇರಿಸಲು ಇಂಟರ್ನೆಟ್ ಬೇಕು.
+hp.q5|I forgot my password|मैं पासवर्ड भूल गया/गई|ನಾನು ಪಾಸ್‌ವರ್ಡ್ ಮರೆತೆ
+hp.a5|On the sign-in page tap “Forgot password?”, type your email and open the link we send you. Check spam if you don’t see it.|साइन इन पेज पर “पासवर्ड भूल गए?” दबाएँ, अपना ईमेल लिखें और भेजा गया लिंक खोलें। न दिखे तो स्पैम देखें।|ಸೈನ್ ಇನ್ ಪುಟದಲ್ಲಿ “ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?” ಒತ್ತಿ, ಇಮೇಲ್ ಟೈಪ್ ಮಾಡಿ ಮತ್ತು ನಾವು ಕಳುಹಿಸುವ ಲಿಂಕ್ ತೆರೆಯಿರಿ. ಕಾಣದಿದ್ದರೆ ಸ್ಪ್ಯಾಮ್ ನೋಡಿ.
+hp.q6|It says I’m not added to a shop yet|लिखा है कि मुझे अभी दुकान में नहीं जोड़ा गया|ನನ್ನನ್ನು ಇನ್ನೂ ಅಂಗಡಿಗೆ ಸೇರಿಸಿಲ್ಲ ಎಂದು ಬರುತ್ತಿದೆ
+hp.a6|You signed up as staff before the owner invited you. Send your email to the owner, who adds it in Settings → Team. Then tap “Check again”. If you actually run a shop, tap “I actually run my own shop”.|आपने मालिक के बुलाने से पहले स्टाफ़ के रूप में साइन अप किया। अपना ईमेल मालिक को भेजें, जो उसे सेटिंग्स → टीम में जोड़ेंगे। फिर “फिर से जाँचें” दबाएँ। अगर आप खुद दुकान चलाते हैं तो “मैं तो अपनी दुकान चलाता/चलाती हूँ” दबाएँ।|ಮಾಲೀಕರು ಆಹ್ವಾನಿಸುವ ಮೊದಲೇ ನೀವು ಸಿಬ್ಬಂದಿಯಾಗಿ ಸೈನ್ ಅಪ್ ಮಾಡಿದ್ದೀರಿ. ನಿಮ್ಮ ಇಮೇಲ್ ಅನ್ನು ಮಾಲೀಕರಿಗೆ ಕಳುಹಿಸಿ, ಅವರು ಸೆಟ್ಟಿಂಗ್ಸ್ → ತಂಡದಲ್ಲಿ ಸೇರಿಸುತ್ತಾರೆ. ನಂತರ “ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ” ಒತ್ತಿ. ನೀವೇ ಅಂಗಡಿ ನಡೆಸುತ್ತಿದ್ದರೆ “ನಾನು ನನ್ನದೇ ಅಂಗಡಿ ನಡೆಸುತ್ತೇನೆ” ಒತ್ತಿ.
+hp.q7|How do I add my staff?|मैं अपना स्टाफ़ कैसे जोड़ूँ?|ನನ್ನ ಸಿಬ್ಬಂದಿಯನ್ನು ಹೇಗೆ ಸೇರಿಸಲಿ?
+hp.a7|Owner: open Settings → Team, type the person’s email, choose Staff or Owner and tap Invite. Then copy the invite message and send it by WhatsApp or SMS. The Team list shows everyone with their email.|मालिक: सेटिंग्स → टीम खोलें, व्यक्ति का ईमेल लिखें, स्टाफ़ या मालिक चुनें और बुलाएँ दबाएँ। फिर निमंत्रण संदेश कॉपी करके व्हाट्सऐप या SMS से भेजें। टीम सूची में सभी लोग अपने ईमेल के साथ दिखते हैं।|ಮಾಲೀಕರು: ಸೆಟ್ಟಿಂಗ್ಸ್ → ತಂಡ ತೆರೆಯಿರಿ, ವ್ಯಕ್ತಿಯ ಇಮೇಲ್ ಟೈಪ್ ಮಾಡಿ, ಸಿಬ್ಬಂದಿ ಅಥವಾ ಮಾಲೀಕ ಆರಿಸಿ ಮತ್ತು ಆಹ್ವಾನಿಸಿ ಒತ್ತಿ. ನಂತರ ಆಹ್ವಾನ ಸಂದೇಶ ನಕಲಿಸಿ ವಾಟ್ಸಾಪ್ ಅಥವಾ SMS ಮೂಲಕ ಕಳುಹಿಸಿ. ತಂಡ ಪಟ್ಟಿಯಲ್ಲಿ ಎಲ್ಲರೂ ಇಮೇಲ್‌ನೊಂದಿಗೆ ಕಾಣುತ್ತಾರೆ.
+hp.q8|How do customers find my deals?|ग्राहकों को मेरे ऑफ़र कैसे मिलते हैं?|ಗ್ರಾಹಕರಿಗೆ ನನ್ನ ಕೊಡುಗೆಗಳು ಹೇಗೆ ಸಿಗುತ್ತವೆ?
+hp.a8|Share the “Today’s deals” page. Customers can search for a product, see prices at every shop, and call or get directions. Add your phone, address and map location in Settings.|“आज के ऑफ़र” पेज साझा करें। ग्राहक प्रोडक्ट खोज सकते हैं, हर दुकान के दाम देख सकते हैं, और फ़ोन या रास्ता पा सकते हैं। सेटिंग्स में अपना फ़ोन, पता और नक्शे की लोकेशन जोड़ें।|“ಇಂದಿನ ಕೊಡುಗೆಗಳು” ಪುಟವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ಗ್ರಾಹಕರು ಉತ್ಪನ್ನ ಹುಡುಕಬಹುದು, ಪ್ರತಿ ಅಂಗಡಿಯ ಬೆಲೆ ನೋಡಬಹುದು, ಕರೆ ಮಾಡಬಹುದು ಅಥವಾ ದಾರಿ ಪಡೆಯಬಹುದು. ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಫೋನ್, ವಿಳಾಸ ಮತ್ತು ನಕ್ಷೆ ಸ್ಥಳ ಸೇರಿಸಿ.
+hp.q9|Can a shop have more than one owner?|क्या एक दुकान के एक से ज़्यादा मालिक हो सकते हैं?|ಒಂದು ಅಂಗಡಿಗೆ ಒಬ್ಬರಿಗಿಂತ ಹೆಚ್ಚು ಮಾಲೀಕರಿರಬಹುದೇ?
+hp.a9|Yes. An owner can invite someone as Owner, or make a staff member an owner in Settings → Team. Separately, anyone who signs up with “I run a shop” gets their own shop.|हाँ। मालिक किसी को मालिक के रूप में बुला सकता है, या सेटिंग्स → टीम में स्टाफ़ को मालिक बना सकता है। अलग से, “मैं दुकान चलाता/चलाती हूँ” चुनकर साइन अप करने वाले को अपनी दुकान मिलती है।|ಹೌದು. ಮಾಲೀಕರು ಯಾರನ್ನಾದರೂ ಮಾಲೀಕರಾಗಿ ಆಹ್ವಾನಿಸಬಹುದು, ಅಥವಾ ಸೆಟ್ಟಿಂಗ್ಸ್ → ತಂಡದಲ್ಲಿ ಸಿಬ್ಬಂದಿಯನ್ನು ಮಾಲೀಕರನ್ನಾಗಿ ಮಾಡಬಹುದು. ಬೇರೆಯಾಗಿ, “ನಾನು ಅಂಗಡಿ ನಡೆಸುತ್ತೇನೆ” ಆರಿಸಿ ಸೈನ್ ಅಪ್ ಮಾಡುವವರಿಗೆ ಅವರದೇ ಅಂಗಡಿ ಸಿಗುತ್ತದೆ.
+hp.q10|The photo doesn’t read my expiry date|फ़ोटो से मेरी एक्सपायरी तारीख़ नहीं पढ़ी जा रही|ಫೋಟೋ ನನ್ನ ಅವಧಿ ದಿನಾಂಕ ಓದುತ್ತಿಲ್ಲ
+hp.a10|Take a close, steady, well-lit photo with only the date in view and no glare. Printed dates work best. Faint ink-jet dates can fail, so check the result and pick the date yourself if needed.|तारीख़ को ही फ़्रेम में रखकर, पास से, स्थिर और अच्छी रोशनी में बिना चमक के फ़ोटो लें। छपी तारीख़ें सबसे अच्छी पढ़ी जाती हैं। हल्की इंकजेट तारीख़ें छूट सकती हैं, इसलिए नतीजा जाँचें और ज़रूरत हो तो तारीख़ खुद चुनें।|ದಿನಾಂಕ ಮಾತ್ರ ಕಾಣುವಂತೆ, ಹತ್ತಿರದಿಂದ, ಸ್ಥಿರವಾಗಿ, ಚೆನ್ನಾಗಿ ಬೆಳಕಿರುವಾಗ, ಪ್ರತಿಫಲನ ಇಲ್ಲದೆ ಫೋಟೋ ತೆಗೆಯಿರಿ. ಮುದ್ರಿತ ದಿನಾಂಕಗಳು ಉತ್ತಮ. ಮಸುಕಾದ ಇಂಕ್‌ಜೆಟ್ ದಿನಾಂಕಗಳು ವಿಫಲವಾಗಬಹುದು, ಆದ್ದರಿಂದ ಫಲಿತಾಂಶ ಪರಿಶೀಲಿಸಿ, ಅಗತ್ಯವಿದ್ದರೆ ದಿನಾಂಕವನ್ನು ನೀವೇ ಆರಿಸಿ.
+hp.q11|Which foods can I add?|मैं कौन-सा खाना जोड़ सकता/सकती हूँ?|ನಾನು ಯಾವ ಆಹಾರ ಸೇರಿಸಬಹುದು?
+hp.a11|Dairy, bakery, fresh produce, packaged snacks, beverages, dry staples and canned goods. Medicines, cosmetics, raw meat and fish, and baby food are not supported.|डेयरी, बेकरी, ताज़ा फल-सब्ज़ी, पैकेट वाले स्नैक्स, पेय, सूखा राशन और डिब्बाबंद सामान। दवाइयाँ, कॉस्मेटिक, कच्चा मांस-मछली और बेबी फ़ूड समर्थित नहीं हैं।|ಡೇರಿ, ಬೇಕರಿ, ತಾಜಾ ಹಣ್ಣು-ತರಕಾರಿ, ಪ್ಯಾಕೆಟ್ ತಿಂಡಿಗಳು, ಪಾನೀಯಗಳು, ಒಣ ಪದಾರ್ಥಗಳು ಮತ್ತು ಡಬ್ಬಿ ಆಹಾರ. ಔಷಧಿ, ಸೌಂದರ್ಯವರ್ಧಕ, ಹಸಿ ಮಾಂಸ-ಮೀನು ಮತ್ತು ಮಕ್ಕಳ ಆಹಾರ ಬೆಂಬಲಿತವಲ್ಲ.

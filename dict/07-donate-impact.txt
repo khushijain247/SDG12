@@ -1,0 +1,120 @@
+dn.title|Donate food|खाना दान करें|ಆಹಾರ ದಾನ ಮಾಡಿ
+dn.sub|Find people and places that can use food before it is wasted|खाना बर्बाद होने से पहले उसे काम में लेने वाले लोग और जगहें खोजें|ಆಹಾರ ವ್ಯರ್ಥವಾಗುವ ಮೊದಲು ಬಳಸಬಹುದಾದ ಜನರು ಮತ್ತು ಸ್ಥಳಗಳನ್ನು ಹುಡುಕಿ
+dn.safety|Only donate food that is still safe to eat. Never donate expired food, and tell the receiver the expiry date.|सिर्फ़ वही खाना दान करें जो अभी खाने के लिए सुरक्षित है। एक्सपायर हो चुका खाना कभी दान न करें और लेने वाले को एक्सपायरी तारीख़ बताएँ।|ತಿನ್ನಲು ಇನ್ನೂ ಸುರಕ್ಷಿತವಾಗಿರುವ ಆಹಾರವನ್ನು ಮಾತ್ರ ದಾನ ಮಾಡಿ. ಅವಧಿ ಮುಗಿದ ಆಹಾರವನ್ನು ಎಂದಿಗೂ ದಾನ ಮಾಡಬೇಡಿ ಮತ್ತು ಪಡೆಯುವವರಿಗೆ ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ತಿಳಿಸಿ.
+dn.partners|My donation partners|मेरे दान साझेदार|ನನ್ನ ದಾನ ಪಾಲುದಾರರು
+dn.add|Add a partner|साझेदार जोड़ें|ಪಾಲುದಾರರನ್ನು ಸೇರಿಸಿ
+dn.name|Name|नाम|ಹೆಸರು
+dn.kind|Type|प्रकार|ಪ್ರಕಾರ
+dn.phone|Phone / WhatsApp|फ़ोन / व्हाट्सऐप|ಫೋನ್ / ವಾಟ್ಸಾಪ್
+dn.hours|When can they receive food?|वे खाना कब ले सकते हैं?|ಅವರು ಆಹಾರವನ್ನು ಯಾವಾಗ ಸ್ವೀಕರಿಸಬಹುದು?
+dn.address|Address|पता|ವಿಳಾಸ
+dn.notes|Notes|नोट्स|ಟಿಪ್ಪಣಿಗಳು
+dn.save|Save partner|साझेदार सहेजें|ಪಾಲುದಾರರನ್ನು ಉಳಿಸಿ
+dn.v.name|Please enter a name.|कृपया नाम लिखें।|ದಯವಿಟ್ಟು ಹೆಸರು ನಮೂದಿಸಿ.
+dn.partners.empty|No partners yet. Add an NGO or community kitchen you trust, or find one below.|अभी कोई साझेदार नहीं है। अपनी भरोसे की कोई NGO या सामुदायिक रसोई जोड़ें, या नीचे से खोजें।|ಇನ್ನೂ ಪಾಲುದಾರರಿಲ್ಲ. ನೀವು ನಂಬುವ ಎನ್‌ಜಿಒ ಅಥವಾ ಸಮುದಾಯ ಅಡುಗೆಮನೆಯನ್ನು ಸೇರಿಸಿ, ಅಥವಾ ಕೆಳಗೆ ಹುಡುಕಿ.
+dn.distance|{d} from your shop|आपकी दुकान से {d} दूर|ನಿಮ್ಮ ಅಂಗಡಿಯಿಂದ {d} ದೂರ
+dn.edit|Edit|बदलें|ಬದಲಿಸಿ
+dn.confirmDelete|Remove {name} from your list?|{name} को अपनी सूची से हटाएँ?|{name} ಅನ್ನು ನಿಮ್ಮ ಪಟ್ಟಿಯಿಂದ ತೆಗೆಯಬೇಕೇ?
+dn.nearby|Places near your shop|आपकी दुकान के पास की जगहें|ನಿಮ್ಮ ಅಂಗಡಿ ಹತ್ತಿರದ ಸ್ಥಳಗಳು
+dn.nearby.sub|Food banks, kitchens, shelters and homes from OpenStreetMap. The map data is community-made and may be incomplete, so call before you go.|ओपनस्ट्रीटमैप से फ़ूड बैंक, रसोइयाँ, शेल्टर और आश्रम। नक्शे का डेटा समुदाय ने बनाया है और अधूरा हो सकता है, इसलिए जाने से पहले फ़ोन करें।|ಓಪನ್‌ಸ್ಟ್ರೀಟ್‌ಮ್ಯಾಪ್‌ನಿಂದ ಫುಡ್ ಬ್ಯಾಂಕ್, ಅಡುಗೆಮನೆ, ಆಶ್ರಯ ಮತ್ತು ಮನೆಗಳು. ನಕ್ಷೆಯ ಮಾಹಿತಿಯನ್ನು ಸಮುದಾಯ ರಚಿಸಿದ್ದು ಅಪೂರ್ಣವಾಗಿರಬಹುದು, ಹೋಗುವ ಮೊದಲು ಕರೆ ಮಾಡಿ.
+dn.radius|Search distance|खोज की दूरी|ಹುಡುಕುವ ದೂರ
+dn.km|{n} km|{n} किमी|{n} ಕಿಮೀ
+dn.find|Find places near me|मेरे पास की जगहें खोजें|ನನ್ನ ಹತ್ತಿರದ ಸ್ಥಳಗಳನ್ನು ಹುಡುಕಿ
+dn.finding|Searching…|खोज रहे हैं…|ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+dn.needLoc|We need your shop location or your phone location. Save your shop location in Settings, or allow location access.|हमें आपकी दुकान की या फ़ोन की लोकेशन चाहिए। सेटिंग्स में दुकान की लोकेशन सहेजें, या लोकेशन की अनुमति दें।|ನಿಮ್ಮ ಅಂಗಡಿಯ ಅಥವಾ ಫೋನ್‌ನ ಸ್ಥಳ ಬೇಕು. ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಅಂಗಡಿಯ ಸ್ಥಳ ಉಳಿಸಿ, ಅಥವಾ ಸ್ಥಳ ಪ್ರವೇಶಕ್ಕೆ ಅನುಮತಿಸಿ.
+dn.nearby.none|Nothing found within {n} km. Try a bigger distance or use the map searches below.|{n} किमी के अंदर कुछ नहीं मिला। दूरी बढ़ाएँ या नीचे दी गई नक्शा खोज इस्तेमाल करें।|{n} ಕಿಮೀ ಒಳಗೆ ಏನೂ ಸಿಗಲಿಲ್ಲ. ದೂರ ಹೆಚ್ಚಿಸಿ ಅಥವಾ ಕೆಳಗಿನ ನಕ್ಷೆ ಹುಡುಕಾಟ ಬಳಸಿ.
+dn.nearby.fail|The map service didn’t answer. Please try again in a minute.|नक्शा सेवा से जवाब नहीं मिला। कृपया एक मिनट बाद फिर कोशिश करें।|ನಕ್ಷೆ ಸೇವೆ ಉತ್ತರಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಒಂದು ನಿಮಿಷದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+dn.web|Website|वेबसाइट|ವೆಬ್‌ಸೈಟ್
+dn.addToList|Add to my list|मेरी सूची में जोड़ें|ನನ್ನ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ
+dn.added|In your list|आपकी सूची में है|ನಿಮ್ಮ ಪಟ್ಟಿಯಲ್ಲಿದೆ
+dn.maps|Search on the map|नक्शे पर खोजें|ನಕ್ಷೆಯಲ್ಲಿ ಹುಡುಕಿ
+dn.maps.sub|Opens Google Maps near your shop.|आपकी दुकान के पास Google Maps खुलता है।|ನಿಮ್ಮ ಅಂಗಡಿ ಹತ್ತಿರ Google Maps ತೆರೆಯುತ್ತದೆ.
+dn.q.foodbank|Food banks|फ़ूड बैंक|ಫುಡ್ ಬ್ಯಾಂಕ್‌ಗಳು
+dn.q.ngo|NGOs that collect surplus food|बचा खाना लेने वाली NGO|ಉಳಿದ ಆಹಾರ ಸಂಗ್ರಹಿಸುವ ಎನ್‌ಜಿಒಗಳು
+dn.q.kitchen|Community kitchens|सामुदायिक रसोइयाँ|ಸಮುದಾಯ ಅಡುಗೆಮನೆಗಳು
+dn.q.oldage|Old-age homes|वृद्धाश्रम|ವೃದ್ಧಾಶ್ರಮಗಳು
+dn.q.children|Children’s homes|बाल गृह|ಮಕ್ಕಳ ಮನೆಗಳು
+dn.q.shelter|Night shelters|रैन बसेरे|ರಾತ್ರಿ ಆಶ್ರಯಗಳು
+dn.orgs|Organisations that collect surplus food|बचा खाना लेने वाले संगठन|ಉಳಿದ ಆಹಾರ ಸಂಗ್ರಹಿಸುವ ಸಂಸ್ಥೆಗಳು
+dn.orgs.sub|Check that they work in your area, then ask them for the current contact number.|देखें कि वे आपके इलाके में काम करते हैं, फिर उनसे मौजूदा फ़ोन नंबर पूछें।|ಅವರು ನಿಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ, ನಂತರ ಪ್ರಸ್ತುತ ಸಂಪರ್ಕ ಸಂಖ್ಯೆ ಕೇಳಿ.
+dn.org.rha|Volunteers who collect surplus food and give it to people in need.|स्वयंसेवक जो बचा खाना इकट्ठा करके ज़रूरतमंदों को देते हैं।|ಉಳಿದ ಆಹಾರ ಸಂಗ್ರಹಿಸಿ ಅಗತ್ಯವಿರುವವರಿಗೆ ನೀಡುವ ಸ್ವಯಂಸೇವಕರು.
+dn.org.fi|A national charity that rescues surplus food and serves meals.|एक राष्ट्रीय संस्था जो बचा खाना बचाकर भोजन परोसती है।|ಉಳಿದ ಆಹಾರವನ್ನು ರಕ್ಷಿಸಿ ಊಟ ನೀಡುವ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ.
+dn.org.fssai|The food regulator’s portal to connect food donors with receivers.|खाद्य नियामक का पोर्टल जो दानदाताओं को लेने वालों से जोड़ता है।|ಆಹಾರ ದಾನಿಗಳನ್ನು ಸ್ವೀಕರಿಸುವವರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುವ ಆಹಾರ ನಿಯಂತ್ರಕರ ಪೋರ್ಟಲ್.
+dn.visit|Open website|वेबसाइट खोलें|ವೆಬ್‌ಸೈಟ್ ತೆರೆಯಿರಿ
+dn.findNear|Find near me|मेरे पास खोजें|ನನ್ನ ಹತ್ತಿರ ಹುಡುಕಿ
+dn.log|Recent donations|हाल के दान|ಇತ್ತೀಚಿನ ದಾನಗಳು
+dn.log.empty|No donations recorded yet. When you tap “Donated” on an item, it appears here.|अभी कोई दान दर्ज नहीं हुआ। किसी चीज़ पर “दान किया” दबाने पर वह यहाँ दिखेगा।|ಇನ್ನೂ ದಾನ ದಾಖಲಾಗಿಲ್ಲ. ವಸ್ತುವಿನ ಮೇಲೆ “ದಾನ ಮಾಡಿದ್ದು” ಒತ್ತಿದಾಗ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.
+dn.log.line|{qty} × {item} to {who}|{qty} × {item}, {who} को|{qty} × {item}, {who} ಅವರಿಗೆ
+dn.log.unknown|someone (not recorded)|कोई (दर्ज नहीं)|ಯಾರೋ (ದಾಖಲಿಸಿಲ್ಲ)
+dn.kind.ngo|NGO|NGO|ಎನ್‌ಜಿಒ
+dn.kind.foodbank|Food bank|फ़ूड बैंक|ಫುಡ್ ಬ್ಯಾಂಕ್
+dn.kind.kitchen|Community kitchen|सामुदायिक रसोई|ಸಮುದಾಯ ಅಡುಗೆಮನೆ
+dn.kind.shelter|Shelter|शेल्टर|ಆಶ್ರಯ
+dn.kind.children|Children’s home|बाल गृह|ಮಕ್ಕಳ ಮನೆ
+dn.kind.oldage|Old-age home|वृद्धाश्रम|ವೃದ್ಧಾಶ್ರಮ
+dn.kind.other|Other|अन्य|ಇತರೆ
+im.owner.sub|The same numbers visitors see on the public Impact page, for your shop only|वही आँकड़े जो आगंतुक सार्वजनिक प्रभाव पेज पर देखते हैं, सिर्फ़ आपकी दुकान के|ಸಾರ್ವಜನಿಕ ಪ್ರಭಾವ ಪುಟದಲ್ಲಿ ಸಂದರ್ಶಕರು ನೋಡುವ ಅದೇ ಅಂಕಿಅಂಶಗಳು, ನಿಮ್ಮ ಅಂಗಡಿಗೆ ಮಾತ್ರ
+im.export|Download report (CSV)|रिपोर्ट डाउनलोड करें (CSV)|ವರದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ (CSV)
+im.print|Print|प्रिंट करें|ಮುದ್ರಿಸಿ
+im.period.today|Today|आज|ಇಂದು
+im.period.week|This week|इस हफ़्ते|ಈ ವಾರ
+im.period.month|This month|इस महीने|ಈ ತಿಂಗಳು
+im.period.all|All time|अब तक|ಇಲ್ಲಿಯವರೆಗೆ
+im.live|Live|लाइव|ಲೈವ್
+im.stale|Offline: showing the last numbers|ऑफ़लाइन: पिछले आँकड़े दिख रहे हैं|ಆಫ್‌ಲೈನ್: ಕೊನೆಯ ಅಂಕಿಅಂಶಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ
+im.retry|Try again|फिर कोशिश करें|ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ
+im.empty.title|No sales recorded yet|अभी कोई बिक्री दर्ज नहीं हुई|ಇನ್ನೂ ಯಾವುದೇ ಮಾರಾಟ ದಾಖಲಾಗಿಲ್ಲ
+im.empty.body|Numbers appear as soon as the first discounted sale or donation is recorded.|पहली छूट वाली बिक्री या दान दर्ज होते ही आँकड़े दिखने लगेंगे।|ಮೊದಲ ರಿಯಾಯಿತಿ ಮಾರಾಟ ಅಥವಾ ದಾನ ದಾಖಲಾದ ತಕ್ಷಣ ಅಂಕಿಅಂಶಗಳು ಕಾಣಿಸುತ್ತವೆ.
+im.error|Couldn’t load the numbers. Please try again.|आँकड़े लोड नहीं हो सके। कृपया फिर कोशिश करें।|ಅಂಕಿಅಂಶಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+im.hero.kicker|Sell food, not waste|खाना बेचें, बर्बाद नहीं|ಆಹಾರ ಮಾರಿ, ವ್ಯರ್ಥ ಮಾಡಬೇಡಿ
+im.hero.title|Our impact|हमारा प्रभाव|ನಮ್ಮ ಪ್ರಭಾವ
+im.hero.sub|Food saved from the bin by local shops|स्थानीय दुकानों ने कचरे से जो खाना बचाया|ಸ್ಥಳೀಯ ಅಂಗಡಿಗಳು ಕಸದ ತೊಟ್ಟಿಯಿಂದ ಉಳಿಸಿದ ಆಹಾರ
+im.shop.all|All shops|सभी दुकानें|ಎಲ್ಲಾ ಅಂಗಡಿಗಳು
+im.shop.label|Shop|दुकान|ಅಂಗಡಿ
+im.deals|See today’s deals|आज के ऑफ़र देखें|ಇಂದಿನ ಕೊಡುಗೆಗಳನ್ನು ನೋಡಿ
+pub.notConfigured|This page isn’t set up yet. The site owner needs to add the server key (see /api/health).|यह पेज अभी सेट नहीं है। साइट के मालिक को सर्वर कुंजी जोड़नी होगी (देखें /api/health)।|ಈ ಪುಟ ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲ. ಸೈಟ್ ಮಾಲೀಕರು ಸರ್ವರ್ ಕೀ ಸೇರಿಸಬೇಕು (/api/health ನೋಡಿ).
+im.tile.saved|Items saved|बचाई गई चीज़ें|ಉಳಿಸಿದ ವಸ್ತುಗಳು
+im.tile.saved.sub|{sold} sold at a discount · {donated} donated|{sold} छूट पर बिकीं · {donated} दान हुईं|{sold} ರಿಯಾಯಿತಿಗೆ ಮಾರಾಟ · {donated} ದಾನ
+im.tile.waste|Food saved from waste|कचरे से बचा खाना|ವ್ಯರ್ಥವಾಗದಂತೆ ಉಳಿಸಿದ ಆಹಾರ
+im.tile.waste.sub|{kg} of it donated|इसमें से {kg} दान हुआ|ಇದರಲ್ಲಿ {kg} ದಾನ
+im.tile.money|Money earned back|वापस कमाई|ಮರಳಿ ಗಳಿಸಿದ ಹಣ
+im.tile.money.sub|From discounted sales|छूट वाली बिक्री से|ರಿಯಾಯಿತಿ ಮಾರಾಟದಿಂದ
+im.tile.co2|CO₂ emissions avoided|बचा हुआ CO₂ उत्सर्जन|ತಪ್ಪಿಸಿದ CO₂ ಹೊರಸೂಸುವಿಕೆ
+im.tile.co2.sub.missing|Some CO₂ numbers aren’t set yet|कुछ CO₂ संख्याएँ अभी सेट नहीं हैं|ಕೆಲವು CO₂ ಸಂಖ್ಯೆಗಳನ್ನು ಇನ್ನೂ ಹೊಂದಿಸಿಲ್ಲ
+im.tile.co2.sub.set|Using published factors|प्रकाशित कारकों के आधार पर|ಪ್ರಕಟಿತ ಅಂಶಗಳ ಆಧಾರದಲ್ಲಿ
+im.show|Show|दिखाएँ|ತೋರಿಸಿ
+im.metric.units|Items|चीज़ें|ವಸ್ತುಗಳು
+im.metric.kg|Kilograms|किलोग्राम|ಕಿಲೋಗ್ರಾಂ
+im.note.noWeight|{n} items have no weight, so kilograms undercount them. Items are always counted correctly.|{n} चीज़ों का वज़न नहीं है, इसलिए किलोग्राम में वे कम गिनी जाती हैं। चीज़ों की गिनती हमेशा सही रहती है।|{n} ವಸ್ತುಗಳಿಗೆ ತೂಕವಿಲ್ಲ, ಆದ್ದರಿಂದ ಕಿಲೋಗ್ರಾಂನಲ್ಲಿ ಅವು ಕಡಿಮೆ ಎಣಿಕೆಯಾಗುತ್ತವೆ. ವಸ್ತುಗಳ ಎಣಿಕೆ ಯಾವಾಗಲೂ ಸರಿಯಾಗಿರುತ್ತದೆ.
+im.trend|Day by day|दिन-ब-दिन|ದಿನದಿಂದ ದಿನಕ್ಕೆ
+im.range7|7 days|7 दिन|7 ದಿನ
+im.range30|30 days|30 दिन|30 ದಿನ
+im.legend.saved|Sold at a discount|छूट पर बिके|ರಿಯಾಯಿತಿಗೆ ಮಾರಾಟ
+im.legend.donated|Donated|दान किए|ದಾನ ಮಾಡಲಾಗಿದೆ
+im.legend.wasted|Thrown away or damaged|फेंके गए या ख़राब|ಎಸೆದ ಅಥವಾ ಹಾಳಾದ
+im.trend.empty|Nothing recorded in this period yet|इस अवधि में अभी कुछ दर्ज नहीं|ಈ ಅವಧಿಯಲ್ಲಿ ಇನ್ನೂ ಏನೂ ದಾಖಲಾಗಿಲ್ಲ
+im.trend.chart|Chart of items sold, donated and thrown away each day|हर दिन बिकी, दान की और फेंकी गई चीज़ों का चार्ट|ಪ್ರತಿದಿನ ಮಾರಾಟ, ದಾನ ಮತ್ತು ಎಸೆದ ವಸ್ತುಗಳ ಚಾರ್ಟ್
+im.outcomes|What happened to items near expiry|एक्सपायरी के पास की चीज़ों का क्या हुआ|ಅವಧಿ ಮುಗಿಯುವ ಹತ್ತಿರದ ವಸ್ತುಗಳಿಗೆ ಏನಾಯಿತು
+im.outcomes.caption|Share of items sold at a discount, donated, and thrown away or damaged|छूट पर बिकी, दान की गई, और फेंकी या ख़राब चीज़ों का हिस्सा|ರಿಯಾಯಿತಿಗೆ ಮಾರಾಟ, ದಾನ, ಮತ್ತು ಎಸೆದ ಅಥವಾ ಹಾಳಾದ ವಸ್ತುಗಳ ಪಾಲು
+im.cat|Saved vs wasted, by food type|खाने के प्रकार के हिसाब से बचाया बनाम बर्बाद|ಆಹಾರದ ಪ್ರಕಾರದ ಪ್ರಕಾರ ಉಳಿಸಿದ ಮತ್ತು ವ್ಯರ್ಥವಾದ
+im.cat.none|no activity yet|अभी कोई गतिविधि नहीं|ಇನ್ನೂ ಚಟುವಟಿಕೆ ಇಲ್ಲ
+im.cat.saved|Saved (sold at a discount + donated)|बचाया (छूट पर बिका + दान)|ಉಳಿಸಿದ (ರಿಯಾಯಿತಿ ಮಾರಾಟ + ದಾನ)
+im.wastage|Wastage rate|बर्बादी की दर|ವ್ಯರ್ಥ ದರ
+im.wastage.sub|Items thrown away out of everything received|मिली हुई कुल चीज़ों में से फेंकी गई चीज़ें|ಸ್ವೀಕರಿಸಿದ ಎಲ್ಲದರಲ್ಲಿ ಎಸೆದ ವಸ್ತುಗಳು
+im.note.missingEF.owner|CO₂ numbers are not set for: {list}.|इनके लिए CO₂ संख्याएँ सेट नहीं हैं: {list}।|ಇವುಗಳಿಗೆ CO₂ ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿಸಿಲ್ಲ: {list}.
+im.note.openSettings|Set them in Settings|सेटिंग्स में सेट करें|ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಹೊಂದಿಸಿ
+im.note.missingEF.public|CO₂ is not counted yet for: {list}.|इनके लिए CO₂ अभी गिना नहीं गया: {list}।|ಇವುಗಳಿಗೆ CO₂ ಅನ್ನು ಇನ್ನೂ ಎಣಿಸಿಲ್ಲ: {list}.
+im.assume|We assume {p}% of discounted sales would have happened at full price anyway, so they aren’t counted as “saved”. CO₂ source: {src}.|हम मानते हैं कि छूट वाली {p}% बिक्री वैसे भी पूरे दाम पर हो जाती, इसलिए उन्हें “बचाया” नहीं गिना जाता। CO₂ स्रोत: {src}।|ರಿಯಾಯಿತಿ ಮಾರಾಟದ {p}% ಹೇಗಿದ್ದರೂ ಪೂರ್ಣ ಬೆಲೆಗೆ ಆಗುತ್ತಿತ್ತು ಎಂದು ನಾವು ಭಾವಿಸುತ್ತೇವೆ, ಆದ್ದರಿಂದ ಅವನ್ನು “ಉಳಿಸಿದ” ಎಂದು ಎಣಿಸುವುದಿಲ್ಲ. CO₂ ಮೂಲ: {src}.
+im.efNotSet|not set yet|अभी सेट नहीं|ಇನ್ನೂ ಹೊಂದಿಸಿಲ್ಲ
+set.confirmRemove|Remove {email} from this shop? They will lose access.|इस दुकान से {email} को हटाएँ? उनकी पहुँच बंद हो जाएगी।|ಈ ಅಂಗಡಿಯಿಂದ {email} ಅನ್ನು ತೆಗೆಯಬೇಕೇ? ಅವರ ಪ್ರವೇಶ ಕೊನೆಗೊಳ್ಳುತ್ತದೆ.
+set.invRole|Role for the new person|नए व्यक्ति की भूमिका|ಹೊಸ ವ್ಯಕ್ತಿಯ ಪಾತ್ರ
+set.joined|Joined {date}|{date} को जुड़े|{date} ರಂದು ಸೇರಿದರು
+set.listed|Show my shop on the public pages|मेरी दुकान को सार्वजनिक पेजों पर दिखाएँ|ನನ್ನ ಅಂಗಡಿಯನ್ನು ಸಾರ್ವಜನಿಕ ಪುಟಗಳಲ್ಲಿ ತೋರಿಸಿ
+set.listedHelp|Customers can then find your deals and see your impact. Switch off to keep your shop private.|तब ग्राहक आपके ऑफ़र ढूँढ सकेंगे और आपका प्रभाव देख सकेंगे। दुकान को निजी रखने के लिए बंद करें।|ಆಗ ಗ್ರಾಹಕರು ನಿಮ್ಮ ಕೊಡುಗೆಗಳನ್ನು ಹುಡುಕಬಹುದು ಮತ್ತು ನಿಮ್ಮ ಪ್ರಭಾವ ನೋಡಬಹುದು. ನಿಮ್ಮ ಅಂಗಡಿಯನ್ನು ಖಾಸಗಿಯಾಗಿಡಲು ಆಫ್ ಮಾಡಿ.
+set.makeOwner|Make owner|मालिक बनाएँ|ಮಾಲೀಕರನ್ನಾಗಿ ಮಾಡಿ
+set.makeStaff|Make staff|स्टाफ़ बनाएँ|ಸಿಬ್ಬಂದಿಯನ್ನಾಗಿ ಮಾಡಿ
+set.ownerNote|Owners can change prices, settings and the team. A shop can have several owners.|मालिक दाम, सेटिंग्स और टीम बदल सकते हैं। एक दुकान के कई मालिक हो सकते हैं।|ಮಾಲೀಕರು ಬೆಲೆ, ಸೆಟ್ಟಿಂಗ್ಸ್ ಮತ್ತು ತಂಡವನ್ನು ಬದಲಿಸಬಹುದು. ಒಂದು ಅಂಗಡಿಗೆ ಹಲವು ಮಾಲೀಕರಿರಬಹುದು.
+set.staffNote|Staff can add stock and record sales. They cannot change prices or settings.|स्टाफ़ स्टॉक जोड़ सकते हैं और बिक्री दर्ज कर सकते हैं। वे दाम या सेटिंग्स नहीं बदल सकते।|ಸಿಬ್ಬಂದಿ ಸ್ಟಾಕ್ ಸೇರಿಸಿ ಮಾರಾಟ ದಾಖಲಿಸಬಹುದು. ಅವರು ಬೆಲೆ ಅಥವಾ ಸೆಟ್ಟಿಂಗ್ಸ್ ಬದಲಿಸಲಾಗದು.
+set.roleChanged|Role updated.|भूमिका बदल दी गई।|ಪಾತ್ರ ಬದಲಾಯಿಸಲಾಗಿದೆ.
+set.teamSub2|Everyone who can sign in to this shop, with their email. Invite more people below.|इस दुकान में साइन इन कर सकने वाले सभी लोग, उनके ईमेल के साथ। और लोगों को नीचे बुलाएँ।|ಈ ಅಂಗಡಿಗೆ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದಾದ ಎಲ್ಲರೂ, ಅವರ ಇಮೇಲ್‌ನೊಂದಿಗೆ. ಇನ್ನಷ್ಟು ಜನರನ್ನು ಕೆಳಗೆ ಆಹ್ವಾನಿಸಿ.
+set.you|you|आप|ನೀವು

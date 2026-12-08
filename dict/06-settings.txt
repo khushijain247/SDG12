@@ -1,0 +1,85 @@
+set.title|Settings|सेटिंग्स|ಸೆಟ್ಟಿಂಗ್ಸ್
+set.subOwner|Choose how your prices fall as expiry gets close|चुनें कि एक्सपायरी पास आने पर कीमतें कैसे घटें|ಅವಧಿ ಹತ್ತಿರವಾದಂತೆ ಬೆಲೆಗಳು ಹೇಗೆ ಇಳಿಯಬೇಕು ಎಂದು ಆರಿಸಿ
+set.subStaff|View only. Ask the owner to change these.|सिर्फ़ देखने के लिए। बदलाव के लिए मालिक से कहें।|ನೋಡಲು ಮಾತ್ರ. ಬದಲಿಸಲು ಮಾಲೀಕರನ್ನು ಕೇಳಿ.
+set.loading|Loading settings…|सेटिंग्स लोड हो रही हैं…|ಸೆಟ್ಟಿಂಗ್ಸ್ ಲೋಡ್ ಆಗುತ್ತಿವೆ…
+set.shop|Your shop|आपकी दुकान|ನಿಮ್ಮ ಅಂಗಡಿ
+set.shopSub|Customers see these on the public deals page, so they know how to reach you.|ग्राहक इन्हें सार्वजनिक ऑफ़र पेज पर देखते हैं, ताकि आप तक पहुँच सकें।|ಗ್ರಾಹಕರು ಇವನ್ನು ಸಾರ್ವಜನಿಕ ಆಫರ್ ಪುಟದಲ್ಲಿ ನೋಡುತ್ತಾರೆ, ಹೀಗಾಗಿ ನಿಮ್ಮನ್ನು ತಲುಪಬಹುದು.
+set.shopName|Shop name|दुकान का नाम|ಅಂಗಡಿಯ ಹೆಸರು
+set.city|Area or city|इलाका या शहर|ಪ್ರದೇಶ ಅಥವಾ ನಗರ
+set.cityPh|e.g. Indiranagar, Bengaluru|जैसे इंदिरानगर, बेंगलुरु|ಉದಾ. ಇಂದಿರಾನಗರ, ಬೆಂಗಳೂರು
+set.phone|Phone / WhatsApp|फ़ोन / WhatsApp|ಫೋನ್ / WhatsApp
+set.phonePh|e.g. 98765 43210|जैसे 98765 43210|ಉದಾ. 98765 43210
+set.hours|Opening hours|खुलने का समय|ತೆರೆಯುವ ಸಮಯ
+set.hoursPh|e.g. 8 am to 9 pm, every day|जैसे रोज़ सुबह 8 से रात 9|ಉದಾ. ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 8 ರಿಂದ ರಾತ್ರಿ 9
+set.address|Shop address|दुकान का पता|ಅಂಗಡಿಯ ವಿಳಾಸ
+set.addressPh|Street, landmark|गली, लैंडमार्क|ರಸ್ತೆ, ಹೆಗ್ಗುರುತು
+set.map|Shop location on the map|नक्शे पर दुकान की जगह|ನಕ್ಷೆಯಲ್ಲಿ ಅಂಗಡಿಯ ಸ್ಥಳ
+set.mapSub|Customers use this for directions, and the Donate page uses it to find places near you.|ग्राहक इससे रास्ता देखते हैं, और दान पेज इससे आपके पास की जगहें ढूँढता है।|ಗ್ರಾಹಕರು ಇದರಿಂದ ದಾರಿ ನೋಡುತ್ತಾರೆ, ಮತ್ತು ದಾನ ಪುಟ ಇದರಿಂದ ನಿಮ್ಮ ಹತ್ತಿರದ ಸ್ಥಳಗಳನ್ನು ಹುಡುಕುತ್ತದೆ.
+set.useHere|Use my current location|मेरी मौजूदा जगह इस्तेमाल करें|ನನ್ನ ಈಗಿನ ಸ್ಥಳ ಬಳಸಿ
+set.fromAddr|Find from the address above|ऊपर के पते से खोजें|ಮೇಲಿನ ವಿಳಾಸದಿಂದ ಹುಡುಕಿ
+set.locSaved|Location set. Don’t forget to press “Save settings”.|जगह तय हो गई। “सेटिंग्स सेव करें” दबाना न भूलें।|ಸ್ಥಳ ನಿಗದಿಯಾಗಿದೆ. “ಸೆಟ್ಟಿಂಗ್ಸ್ ಉಳಿಸಿ” ಒತ್ತಲು ಮರೆಯಬೇಡಿ.
+set.locNone|No location set yet.|अभी कोई जगह तय नहीं है।|ಇನ್ನೂ ಸ್ಥಳ ನಿಗದಿಯಾಗಿಲ್ಲ.
+set.locClear|Remove location|जगह हटाएँ|ಸ್ಥಳ ತೆಗೆಯಿರಿ
+set.locDenied|Location is blocked. Allow location access in your browser, or use “Find from the address above”.|लोकेशन बंद है। ब्राउज़र में लोकेशन की अनुमति दें, या “ऊपर के पते से खोजें” इस्तेमाल करें।|ಸ್ಥಳ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸ್ಥಳದ ಅನುಮತಿ ನೀಡಿ, ಅಥವಾ “ಮೇಲಿನ ವಿಳಾಸದಿಂದ ಹುಡುಕಿ” ಬಳಸಿ.
+set.locFail|Couldn’t get the location. Please try again.|जगह नहीं मिल सकी। कृपया फिर कोशिश करें।|ಸ್ಥಳ ಸಿಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+set.locNotFound|We couldn’t find that address on the map. Try adding the area and city.|वह पता नक्शे पर नहीं मिला। इलाका और शहर जोड़कर देखें।|ಆ ವಿಳಾಸ ನಕ್ಷೆಯಲ್ಲಿ ಸಿಗಲಿಲ್ಲ. ಪ್ರದೇಶ ಮತ್ತು ನಗರ ಸೇರಿಸಿ ನೋಡಿ.
+set.finding|Finding…|खोज रहा है…|ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+set.rules|When should prices drop?|कीमतें कब घटें?|ಬೆಲೆಗಳು ಯಾವಾಗ ಇಳಿಯಬೇಕು?
+set.rulesSub|Each type of food has its own rules. Fresh things like milk and bread need discounts sooner than packets and tins. Change a number and the example under it updates straight away.|हर तरह के खाने के अपने नियम हैं। दूध और ब्रेड जैसी ताज़ी चीज़ों पर पैकेट और डिब्बों से जल्दी छूट चाहिए। कोई संख्या बदलें, नीचे का उदाहरण तुरंत बदल जाएगा।|ಪ್ರತಿ ಆಹಾರ ವಿಧಕ್ಕೂ ತನ್ನದೇ ನಿಯಮಗಳಿವೆ. ಹಾಲು, ಬ್ರೆಡ್‌ನಂತಹ ತಾಜಾ ವಸ್ತುಗಳಿಗೆ ಪ್ಯಾಕೆಟ್ ಮತ್ತು ಡಬ್ಬಿಗಳಿಗಿಂತ ಬೇಗ ರಿಯಾಯಿತಿ ಬೇಕು. ಒಂದು ಸಂಖ್ಯೆ ಬದಲಿಸಿದರೆ ಕೆಳಗಿನ ಉದಾಹರಣೆ ತಕ್ಷಣ ಬದಲಾಗುತ್ತದೆ.
+set.start|Start discounting this many days before expiry|एक्सपायरी से इतने दिन पहले छूट शुरू करें|ಅವಧಿ ಮುಗಿಯುವ ಇಷ್ಟು ದಿನ ಮೊದಲು ರಿಯಾಯಿತಿ ಆರಂಭಿಸಿ
+set.days|days|दिन|ದಿನ
+set.maxOff|Biggest discount allowed|अधिकतम छूट|ಅನುಮತಿಸಿದ ಗರಿಷ್ಠ ರಿಯಾಯಿತಿ
+set.pctOff|% off|% छूट|% ರಿಯಾಯಿತಿ
+set.how|How should the price fall?|कीमत कैसे घटे?|ಬೆಲೆ ಹೇಗೆ ಇಳಿಯಬೇಕು?
+set.speed.1|Steady: drops evenly every day|एक-सा: हर दिन बराबर घटती है|ಸ್ಥಿರ: ಪ್ರತಿದಿನ ಸಮನಾಗಿ ಇಳಿಯುತ್ತದೆ
+set.speed.1.5|Gradual: small drops at first, bigger near the date|धीरे-धीरे: शुरू में थोड़ी, तारीख के पास ज़्यादा|ಹಂತಹಂತವಾಗಿ: ಆರಂಭದಲ್ಲಿ ಸ್ವಲ್ಪ, ದಿನಾಂಕ ಹತ್ತಿರ ಹೆಚ್ಚು
+set.speed.2|Late: stays high, then falls quickly near the date|देर से: ऊँची रहती है, फिर तारीख के पास तेज़ी से गिरती है|ತಡವಾಗಿ: ಎತ್ತರದಲ್ಲಿರುತ್ತದೆ, ನಂತರ ದಿನಾಂಕ ಹತ್ತಿರ ವೇಗವಾಗಿ ಇಳಿಯುತ್ತದೆ
+set.speed.3|Very late: almost no discount until the last days|बहुत देर से: आखिरी दिनों तक लगभग कोई छूट नहीं|ತುಂಬಾ ತಡವಾಗಿ: ಕೊನೆಯ ದಿನಗಳವರೆಗೆ ಬಹುತೇಕ ರಿಯಾಯಿತಿ ಇಲ್ಲ
+set.custom|Custom ({k})|कस्टम ({k})|ಕಸ್ಟಮ್ ({k})
+set.exTitle|Example: a ₹100 item|उदाहरण: ₹100 का आइटम|ಉದಾಹರಣೆ: ₹100 ವಸ್ತು
+set.exLine|With {d} left it sells for {p}|{d} बाकी हों तो यह {p} में बिकता है|{d} ಬಾಕಿ ಇದ್ದರೆ ಇದು {p}ಗೆ ಮಾರಾಟವಾಗುತ್ತದೆ
+set.exOff|({p} off)|({p} छूट)|({p} ರಿಯಾಯಿತಿ)
+set.exNone|(no discount yet)|(अभी छूट नहीं)|(ಇನ್ನೂ ರಿಯಾಯಿತಿ ಇಲ್ಲ)
+set.exEmpty|Fill in the numbers above to see an example.|उदाहरण देखने के लिए ऊपर की संख्याएँ भरें।|ಉದಾಹರಣೆ ನೋಡಲು ಮೇಲಿನ ಸಂಖ್ಯೆಗಳನ್ನು ತುಂಬಿ.
+set.exDays.one|1 day|1 दिन|1 ದಿನ
+set.exDays.many|{n} days|{n} दिन|{n} ದಿನ
+set.exNote|Prices never go below what the item cost you, and never above the printed price (MRP).|कीमत कभी उस लागत से नीचे नहीं जाती जो आपने दी, और छपी कीमत (MRP) से ऊपर नहीं जाती।|ಬೆಲೆ ನೀವು ಕೊಟ್ಟ ವೆಚ್ಚಕ್ಕಿಂತ ಕೆಳಗೆ ಹೋಗುವುದಿಲ್ಲ, ಮತ್ತು ಮುದ್ರಿತ ಬೆಲೆ (MRP) ಗಿಂತ ಮೇಲೆ ಹೋಗುವುದಿಲ್ಲ.
+set.more|More options|और विकल्प|ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು
+set.older|Older packs cost at most this much of the newer pack’s price|पुराने पैक की कीमत नए पैक की कीमत के इतने प्रतिशत से ज़्यादा नहीं|ಹಳೆಯ ಪ್ಯಾಕ್‌ಗಳ ಬೆಲೆ ಹೊಸ ಪ್ಯಾಕ್ ಬೆಲೆಯ ಇಷ್ಟು ಶೇಕಡಾಕ್ಕಿಂತ ಹೆಚ್ಚಿರಬಾರದು
+set.olderHelp|So customers pick the older pack first. 85% means the older pack is at least 15% cheaper.|ताकि ग्राहक पहले पुराना पैक चुनें। 85% का मतलब पुराना पैक कम से कम 15% सस्ता है।|ಗ್ರಾಹಕರು ಮೊದಲು ಹಳೆಯ ಪ್ಯಾಕ್ ಆರಿಸುವಂತೆ. 85% ಎಂದರೆ ಹಳೆಯ ಪ್ಯಾಕ್ ಕನಿಷ್ಠ 15% ಅಗ್ಗ.
+set.co2|CO₂ saved per kg of food (for the impact report)|हर किलो खाने पर बचा CO₂ (असर रिपोर्ट के लिए)|ಪ್ರತಿ ಕೆಜಿ ಆಹಾರಕ್ಕೆ ಉಳಿದ CO₂ (ಪರಿಣಾಮ ವರದಿಗಾಗಿ)
+set.co2Help|Leave empty if you don’t know. Use a published number and name the source below.|पता न हो तो खाली छोड़ें। प्रकाशित संख्या इस्तेमाल करें और नीचे स्रोत का नाम लिखें।|ಗೊತ್ತಿಲ್ಲದಿದ್ದರೆ ಖಾಲಿ ಬಿಡಿ. ಪ್ರಕಟಿತ ಸಂಖ್ಯೆ ಬಳಸಿ ಮತ್ತು ಕೆಳಗೆ ಮೂಲದ ಹೆಸರು ಬರೆಯಿರಿ.
+set.notSet|not set|तय नहीं|ನಿಗದಿಯಾಗಿಲ್ಲ
+set.impact|For your impact report|आपकी असर रिपोर्ट के लिए|ನಿಮ್ಮ ಪರಿಣಾಮ ವರದಿಗಾಗಿ
+set.anyway|Would have sold anyway|वैसे भी बिक जाता|ಹೇಗಿದ್ದರೂ ಮಾರಾಟವಾಗುತ್ತಿತ್ತು
+set.anywayHelp|Out of 100 discounted items you sold, how many would customers have bought at full price anyway? This keeps the “food saved” numbers honest. If unsure, leave 20.|छूट पर बेचे 100 आइटम में से कितने ग्राहक वैसे भी पूरी कीमत पर खरीद लेते? इससे “बचाए गए खाने” के आँकड़े ईमानदार रहते हैं। पक्का न हो तो 20 रहने दें।|ರಿಯಾಯಿತಿಯಲ್ಲಿ ಮಾರಿದ 100 ವಸ್ತುಗಳಲ್ಲಿ ಎಷ್ಟನ್ನು ಗ್ರಾಹಕರು ಹೇಗಿದ್ದರೂ ಪೂರ್ಣ ಬೆಲೆಗೆ ಖರೀದಿಸುತ್ತಿದ್ದರು? ಇದು “ಉಳಿಸಿದ ಆಹಾರ” ಅಂಕಿಗಳನ್ನು ನಿಜವಾಗಿಡುತ್ತದೆ. ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ 20 ಇರಲಿ.
+set.source|Where do the CO₂ numbers come from?|CO₂ की संख्याएँ कहाँ से आई हैं?|CO₂ ಸಂಖ್ಯೆಗಳು ಎಲ್ಲಿಂದ ಬಂದಿವೆ?
+set.sourcePh|e.g. WRAP 2023, Table 4|जैसे WRAP 2023, Table 4|ಉದಾ. WRAP 2023, Table 4
+set.sourceHelp|Printed on every impact report. Use published figures (WRAP, FAO) and name the year.|हर असर रिपोर्ट पर छपता है। प्रकाशित आँकड़े (WRAP, FAO) इस्तेमाल करें और साल लिखें।|ಪ್ರತಿ ಪರಿಣಾಮ ವರದಿಯಲ್ಲಿ ಮುದ್ರಿತವಾಗುತ್ತದೆ. ಪ್ರಕಟಿತ ಅಂಕಿ (WRAP, FAO) ಬಳಸಿ ಮತ್ತು ವರ್ಷ ಬರೆಯಿರಿ.
+set.saveBtn|Save settings|सेटिंग्स सेव करें|ಸೆಟ್ಟಿಂಗ್ಸ್ ಉಳಿಸಿ
+set.saveHint|Changes apply to all prices as soon as you save.|सेव करते ही बदलाव सभी कीमतों पर लागू होते हैं।|ಉಳಿಸಿದ ತಕ್ಷಣ ಬದಲಾವಣೆಗಳು ಎಲ್ಲಾ ಬೆಲೆಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ.
+set.saved|Saved. Prices have been updated everywhere.|सेव हो गया। कीमतें हर जगह अपडेट हो गईं।|ಉಳಿಸಲಾಗಿದೆ. ಬೆಲೆಗಳು ಎಲ್ಲೆಡೆ ಅಪ್‌ಡೇಟ್ ಆಗಿವೆ.
+set.team|Team|टीम|ತಂಡ
+set.teamSub|Staff can add stock, record sales and see prices. Only you can change these settings.|स्टाफ़ स्टॉक जोड़ सकता है, बिक्री दर्ज कर सकता है और कीमतें देख सकता है। ये सेटिंग्स सिर्फ़ आप बदल सकते हैं।|ಸಿಬ್ಬಂದಿ ಸ್ಟಾಕ್ ಸೇರಿಸಬಹುದು, ಮಾರಾಟ ದಾಖಲಿಸಬಹುದು ಮತ್ತು ಬೆಲೆ ನೋಡಬಹುದು. ಈ ಸೆಟ್ಟಿಂಗ್ಸ್ ನೀವು ಮಾತ್ರ ಬದಲಿಸಬಹುದು.
+set.waiting|{email} · waiting to join|{email} · जुड़ने का इंतज़ार|{email} · ಸೇರಲು ಕಾಯುತ್ತಿದ್ದಾರೆ
+set.copyMsg|Copy invite message|न्योता संदेश कॉपी करें|ಆಹ್ವಾನ ಸಂದೇಶ ನಕಲಿಸಿ
+set.inviteBy|Invite staff by email|ईमेल से स्टाफ़ को बुलाएँ|ಇಮೇಲ್ ಮೂಲಕ ಸಿಬ್ಬಂದಿಯನ್ನು ಆಹ್ವಾನಿಸಿ
+set.invite|Invite|बुलाएँ|ಆಹ್ವಾನಿಸಿ
+set.copyLink|Copy invite link|न्योता लिंक कॉपी करें|ಆಹ್ವಾನ ಲಿಂಕ್ ನಕಲಿಸಿ
+set.teamNote|Your staff open the link, create an account with the same email you invited, and they’re in.|आपका स्टाफ़ लिंक खोलकर उसी ईमेल से अकाउंट बनाता है जिसे आपने बुलाया था, और वे अंदर आ जाते हैं।|ನಿಮ್ಮ ಸಿಬ್ಬಂದಿ ಲಿಂಕ್ ತೆರೆದು ನೀವು ಆಹ್ವಾನಿಸಿದ ಅದೇ ಇಮೇಲ್‌ನಿಂದ ಖಾತೆ ರಚಿಸುತ್ತಾರೆ, ಅಷ್ಟೇ.
+set.role.owner|Owner|मालिक|ಮಾಲೀಕ
+set.role.staff|Staff|स्टाफ़|ಸಿಬ್ಬಂದಿ
+set.invCopied|Added. An invite message is copied. Paste it into WhatsApp or SMS.|जोड़ दिया। न्योता संदेश कॉपी हो गया है। इसे WhatsApp या SMS में चिपकाएँ।|ಸೇರಿಸಲಾಗಿದೆ. ಆಹ್ವಾನ ಸಂದೇಶ ನಕಲಾಗಿದೆ. ಅದನ್ನು WhatsApp ಅಥವಾ SMS ನಲ್ಲಿ ಅಂಟಿಸಿ.
+set.msgCopied|Invite message copied. Paste it into WhatsApp or SMS.|न्योता संदेश कॉपी हो गया। इसे WhatsApp या SMS में चिपकाएँ।|ಆಹ್ವಾನ ಸಂದೇಶ ನಕಲಾಗಿದೆ. ಅದನ್ನು WhatsApp ಅಥವಾ SMS ನಲ್ಲಿ ಅಂಟಿಸಿ.
+set.linkCopied|Invite link copied. Paste it into WhatsApp or SMS.|न्योता लिंक कॉपी हो गया। इसे WhatsApp या SMS में चिपकाएँ।|ಆಹ್ವಾನ ಲಿಂಕ್ ನಕಲಾಗಿದೆ. ಅದನ್ನು WhatsApp ಅಥವಾ SMS ನಲ್ಲಿ ಅಂಟಿಸಿ.
+set.copyFail|Couldn’t copy automatically. Select the text and copy it yourself.|अपने-आप कॉपी नहीं हो सका। टेक्स्ट चुनकर खुद कॉपी करें।|ತಾನಾಗಿ ನಕಲಿಸಲಾಗಲಿಲ್ಲ. ಪಠ್ಯವನ್ನು ಆರಿಸಿ ನೀವೇ ನಕಲಿಸಿ.
+set.badEmail|That email address doesn’t look right.|यह ईमेल पता सही नहीं लग रहा।|ಈ ಇಮೇಲ್ ವಿಳಾಸ ಸರಿಯಾಗಿಲ್ಲ.
+set.inviteText|Hi! Please join {shop} on Save Food.\n1. Open {url}\n2. Tap “New here? Create an account”\n3. Use this email: {email}\nChoose any password you like.|नमस्ते! कृपया Save Food पर {shop} से जुड़ें।\n1. {url} खोलें\n2. “नए हैं? अकाउंट बनाएँ” दबाएँ\n3. यह ईमेल इस्तेमाल करें: {email}\nकोई भी पासवर्ड चुन लें।|ನಮಸ್ಕಾರ! ದಯವಿಟ್ಟು Save Food ನಲ್ಲಿ {shop} ಗೆ ಸೇರಿ.\n1. {url} ತೆರೆಯಿರಿ\n2. “ಹೊಸಬರೇ? ಖಾತೆ ರಚಿಸಿ” ಒತ್ತಿ\n3. ಈ ಇಮೇಲ್ ಬಳಸಿ: {email}\nನಿಮಗೆ ಇಷ್ಟವಾದ ಯಾವುದೇ ಪಾಸ್‌ವರ್ಡ್ ಆರಿಸಿ.
+set.linkText|Join {shop} on Save Food: open {url} and tap “New here? Create an account”. Use the email I invited.|Save Food पर {shop} से जुड़ें: {url} खोलकर “नए हैं? अकाउंट बनाएँ” दबाएँ। जिस ईमेल पर मैंने बुलाया है वही इस्तेमाल करें।|Save Food ನಲ್ಲಿ {shop} ಗೆ ಸೇರಿ: {url} ತೆರೆದು “ಹೊಸಬರೇ? ಖಾತೆ ರಚಿಸಿ” ಒತ್ತಿ. ನಾನು ಆಹ್ವಾನಿಸಿದ ಇಮೇಲ್ ಬಳಸಿ.
+set.v.days|{c}: “Start discounting” must be 1 day or more.|{c}: “छूट शुरू करें” कम से कम 1 दिन होना चाहिए।|{c}: “ರಿಯಾಯಿತಿ ಆರಂಭ” ಕನಿಷ್ಠ 1 ದಿನ ಇರಬೇಕು.
+set.v.max|{c}: “Biggest discount” must be between 0% and 90%.|{c}: “अधिकतम छूट” 0% से 90% के बीच होनी चाहिए।|{c}: “ಗರಿಷ್ಠ ರಿಯಾಯಿತಿ” 0% ರಿಂದ 90% ನಡುವೆ ಇರಬೇಕು.
+set.v.speed|{c}: pick how fast the price should fall.|{c}: चुनें कि कीमत कितनी तेज़ी से घटे।|{c}: ಬೆಲೆ ಎಷ್ಟು ವೇಗವಾಗಿ ಇಳಿಯಬೇಕು ಎಂದು ಆರಿಸಿ.
+set.v.older|{c}: the older-pack limit must be between 1% and 100%.|{c}: पुराने पैक की सीमा 1% से 100% के बीच होनी चाहिए।|{c}: ಹಳೆಯ ಪ್ಯಾಕ್ ಮಿತಿ 1% ರಿಂದ 100% ನಡುವೆ ಇರಬೇಕು.
+set.v.co2|{c}: the CO₂ number must be 0 or more (or leave it empty).|{c}: CO₂ की संख्या 0 या उससे ज़्यादा होनी चाहिए (या खाली छोड़ें)।|{c}: CO₂ ಸಂಖ್ಯೆ 0 ಅಥವಾ ಹೆಚ್ಚು ಇರಬೇಕು (ಅಥವಾ ಖಾಲಿ ಬಿಡಿ).
+set.v.anyway|The “would have sold anyway” number must be between 0 and 100.|“वैसे भी बिक जाता” संख्या 0 से 100 के बीच होनी चाहिए।|“ಹೇಗಿದ್ದರೂ ಮಾರಾಟವಾಗುತ್ತಿತ್ತು” ಸಂಖ್ಯೆ 0 ರಿಂದ 100 ನಡುವೆ ಇರಬೇಕು.
+set.v.name|Please give your shop a name.|कृपया दुकान का नाम लिखें।|ದಯವಿಟ್ಟು ಅಂಗಡಿಗೆ ಹೆಸರು ಕೊಡಿ.

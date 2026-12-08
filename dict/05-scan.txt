@@ -1,0 +1,68 @@
+s.title|Add stock|स्टॉक जोड़ें|ಸ್ಟಾಕ್ ಸೇರಿಸಿ
+s.sub|Scan the barcode, check the expiry date, then save.|बारकोड स्कैन करें, एक्सपायरी तारीख जाँचें, फिर सेव करें।|ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ, ಅವಧಿ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ, ನಂತರ ಉಳಿಸಿ.
+s.scan|Scan the barcode|बारकोड स्कैन करें|ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ
+s.scanSub|Point your phone camera at the barcode on the pack|फ़ोन का कैमरा पैक के बारकोड की ओर करें|ಫೋನ್ ಕ್ಯಾಮೆರಾವನ್ನು ಪ್ಯಾಕ್‌ನ ಬಾರ್‌ಕೋಡ್ ಕಡೆಗೆ ಹಿಡಿಯಿರಿ
+s.type|Type it in|हाथ से लिखें|ಕೈಯಿಂದ ಟೈಪ್ ಮಾಡಿ
+s.typeSub|No barcode, or loose items|बारकोड नहीं या खुला सामान|ಬಾರ್‌ಕೋಡ್ ಇಲ್ಲ, ಅಥವಾ ಬಿಡಿ ವಸ್ತುಗಳು
+s.many|Add many at once|एक साथ कई जोड़ें|ಒಂದೇ ಬಾರಿ ಹಲವು ಸೇರಿಸಿ
+s.manySub|Upload a spreadsheet (CSV file)|स्प्रेडशीट (CSV फ़ाइल) अपलोड करें|ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ (CSV ಫೈಲ್) ಅಪ್‌ಲೋಡ್ ಮಾಡಿ
+s.csvHow|How should my spreadsheet look?|मेरी स्प्रेडशीट कैसी होनी चाहिए?|ನನ್ನ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ ಹೇಗಿರಬೇಕು?
+s.csvHelp|The first row must have these column names. Write dates like 2026-12-31 (year-month-day). The category must be one of: {cats}.|पहली पंक्ति में ये कॉलम नाम होने चाहिए। तारीख ऐसे लिखें: 2026-12-31 (साल-महीना-दिन)। श्रेणी इनमें से एक होनी चाहिए: {cats}।|ಮೊದಲ ಸಾಲಿನಲ್ಲಿ ಈ ಕಾಲಮ್ ಹೆಸರುಗಳಿರಬೇಕು. ದಿನಾಂಕವನ್ನು ಹೀಗೆ ಬರೆಯಿರಿ: 2026-12-31 (ವರ್ಷ-ತಿಂಗಳು-ದಿನ). ವರ್ಗ ಇವುಗಳಲ್ಲಿ ಒಂದಾಗಿರಬೇಕು: {cats}.
+s.look.known|You’ve added this product before. Just enter the expiry date and how many you received.|आपने यह प्रोडक्ट पहले जोड़ा है। बस एक्सपायरी तारीख और मिली संख्या डालें।|ನೀವು ಈ ಉತ್ಪನ್ನವನ್ನು ಮೊದಲು ಸೇರಿಸಿದ್ದೀರಿ. ಅವಧಿ ದಿನಾಂಕ ಮತ್ತು ಬಂದ ಸಂಖ್ಯೆ ಮಾತ್ರ ನಮೂದಿಸಿ.
+s.look.notCode|This doesn’t look like a product barcode. Please fill in the details yourself.|यह प्रोडक्ट का बारकोड नहीं लगता। कृपया जानकारी खुद भरें।|ಇದು ಉತ್ಪನ್ನದ ಬಾರ್‌ಕೋಡ್‌ನಂತೆ ಕಾಣುತ್ತಿಲ್ಲ. ದಯವಿಟ್ಟು ವಿವರಗಳನ್ನು ನೀವೇ ತುಂಬಿ.
+s.look.busy|Looking up this product…|यह प्रोडक्ट खोजा जा रहा है…|ಈ ಉತ್ಪನ್ನವನ್ನು ಹುಡುಕಲಾಗುತ್ತಿದೆ…
+s.look.found|Found it. Please check the details are right.|मिल गया। कृपया जाँचें कि जानकारी सही है।|ಸಿಕ್ಕಿತು. ವಿವರಗಳು ಸರಿಯಾಗಿವೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.
+s.look.unknown|We don’t know this product yet. Fill it in once and the app will remember it next time.|हम इस प्रोडक्ट को अभी नहीं जानते। एक बार भर दें, ऐप अगली बार याद रखेगा।|ನಮಗೆ ಈ ಉತ್ಪನ್ನ ಇನ್ನೂ ಗೊತ್ತಿಲ್ಲ. ಒಮ್ಮೆ ತುಂಬಿ, ಮುಂದಿನ ಬಾರಿ ಆ್ಯಪ್ ನೆನಪಿಟ್ಟುಕೊಳ್ಳುತ್ತದೆ.
+s.look.offline|No internet, so we couldn’t look it up. Please type the details.|इंटरनेट नहीं है, इसलिए खोज नहीं सके। कृपया जानकारी खुद लिखें।|ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಹುಡುಕಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ವಿವರಗಳನ್ನು ಟೈಪ್ ಮಾಡಿ.
+s.ocr.ok|Date read from the photo. Please check it matches the pack.|फ़ोटो से तारीख पढ़ी गई। कृपया देखें कि पैक से मेल खाती है।|ಫೋಟೋದಿಂದ ದಿನಾಂಕ ಓದಲಾಗಿದೆ. ಪ್ಯಾಕ್‌ನೊಂದಿಗೆ ಹೊಂದುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.
+s.ocr.none|Couldn’t read a date from that photo. Please pick it yourself.|उस फ़ोटो से तारीख नहीं पढ़ी जा सकी। कृपया खुद चुनें।|ಆ ಫೋಟೋದಿಂದ ದಿನಾಂಕ ಓದಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ನೀವೇ ಆರಿಸಿ.
+s.ocr.fail|Couldn’t read the photo. Please pick the date yourself.|फ़ोटो पढ़ी नहीं जा सकी। कृपया तारीख खुद चुनें।|ಫೋಟೋ ಓದಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ದಿನಾಂಕವನ್ನು ನೀವೇ ಆರಿಸಿ.
+s.saved|Saved: {n} × {name}|सेव हुआ: {n} × {name}|ಉಳಿಸಲಾಗಿದೆ: {n} × {name}
+s.noNet|No internet, so this wasn’t saved. Please try again when you’re online.|इंटरनेट नहीं है, इसलिए सेव नहीं हुआ। इंटरनेट आने पर फिर कोशिश करें।|ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ, ಆದ್ದರಿಂದ ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಇಂಟರ್ನೆಟ್ ಬಂದಾಗ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+s.imported|Added {n} item(s).|{n} आइटम जोड़े गए।|{n} ವಸ್ತುಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ.
+s.importedSkipped|Added {n} item(s). {m} row(s) skipped because something was missing or wrong.|{n} आइटम जोड़े गए। {m} पंक्ति छोड़ी गई क्योंकि कुछ छूटा या गलत था।|{n} ವಸ್ತುಗಳನ್ನು ಸೇರಿಸಲಾಗಿದೆ. ಏನೋ ಕಾಣೆಯಾಗಿದ್ದರಿಂದ ಅಥವಾ ತಪ್ಪಾಗಿದ್ದರಿಂದ {m} ಸಾಲು ಬಿಡಲಾಗಿದೆ.
+s.about|About the product|प्रोडक्ट के बारे में|ಉತ್ಪನ್ನದ ಬಗ್ಗೆ
+s.name|Product name *|प्रोडक्ट का नाम *|ಉತ್ಪನ್ನದ ಹೆಸರು *
+s.namePh|Amul Taaza Milk|अमूल ताज़ा दूध|ಅಮುಲ್ ತಾಜಾ ಹಾಲು
+s.brand|Brand|ब्रांड|ಬ್ರ್ಯಾಂಡ್
+s.barcode|Barcode|बारकोड|ಬಾರ್‌ಕೋಡ್
+s.kind|What kind of food is it? *|यह किस तरह का खाना है? *|ಇದು ಯಾವ ರೀತಿಯ ಆಹಾರ? *
+s.pack|Pack size|पैक का आकार|ಪ್ಯಾಕ್ ಗಾತ್ರ
+s.packPh|500 ml|500 ml|500 ml
+s.weight|Weight of one pack (kg)|एक पैक का वज़न (kg)|ಒಂದು ಪ್ಯಾಕ್‌ನ ತೂಕ (kg)
+s.mrp|Printed price (MRP) ₹ *|छपी कीमत (MRP) ₹ *|ಮುದ್ರಿತ ಬೆಲೆ (MRP) ₹ *
+s.mrpShort|Printed price (MRP) ₹|छपी कीमत (MRP) ₹|ಮುದ್ರಿತ ಬೆಲೆ (MRP) ₹
+s.photo|Photo (optional)|फ़ोटो (वैकल्पिक)|ಫೋಟೋ (ಐಚ್ಛಿಕ)
+s.change|Change product details|प्रोडक्ट की जानकारी बदलें|ಉತ್ಪನ್ನ ವಿವರ ಬದಲಿಸಿ
+s.delivery|This delivery|यह माल|ಈ ಸರಕು
+s.expiry|Expiry date *|एक्सपायरी तारीख *|ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ *
+s.readPhoto|Read from photo|फ़ोटो से पढ़ें|ಫೋಟೋದಿಂದ ಓದಿ
+s.reading|Reading…|पढ़ रहा है…|ಓದುತ್ತಿದೆ…
+s.qty|How many? *|कितने? *|ಎಷ್ಟು? *
+s.cost|You paid ₹ (each) *|आपने दिया ₹ (प्रति पीस) *|ನೀವು ಕೊಟ್ಟದ್ದು ₹ (ಪ್ರತಿಯೊಂದಕ್ಕೆ) *
+s.costHigh|That’s more than the printed price. Please check.|यह छपी कीमत से ज़्यादा है। कृपया जाँचें।|ಇದು ಮುದ್ರಿತ ಬೆಲೆಗಿಂತ ಹೆಚ್ಚು. ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.
+s.lot|Batch no. (optional)|बैच नंबर (वैकल्पिक)|ಬ್ಯಾಚ್ ಸಂಖ್ಯೆ (ಐಚ್ಛಿಕ)
+s.need|Still needed: {list}.|अभी ये चाहिए: {list}।|ಇನ್ನೂ ಬೇಕಾಗಿರುವುದು: {list}.
+s.m.name|product name|प्रोडक्ट का नाम|ಉತ್ಪನ್ನದ ಹೆಸರು
+s.m.kind|what kind of food it is|खाने का प्रकार|ಆಹಾರದ ವಿಧ
+s.m.mrp|printed price|छपी कीमत|ಮುದ್ರಿತ ಬೆಲೆ
+s.m.expiry|expiry date|एक्सपायरी तारीख|ಅವಧಿ ದಿನಾಂಕ
+s.m.qty|how many|कितने|ಎಷ್ಟು
+s.m.cost|what you paid|आपने कितना दिया|ನೀವು ಕೊಟ್ಟದ್ದು
+s.m.costHigh|a cost that’s not above the printed price|छपी कीमत से ज़्यादा न हो ऐसी लागत|ಮುದ್ರಿತ ಬೆಲೆಗಿಂತ ಹೆಚ್ಚಿಲ್ಲದ ವೆಚ್ಚ
+s.review|Check and save|जाँचें और सेव करें|ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಉಳಿಸಿ
+s.checkTitle|Check before saving|सेव करने से पहले जाँचें|ಉಳಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ
+s.expiresOn|Expires {date}|एक्सपायरी {date}|ಅವಧಿ ಮುಗಿಯುವುದು {date}
+s.priceToday|Price today {p}|आज की कीमत {p}|ಇಂದಿನ ಬೆಲೆ {p}
+s.discStarts|Discounts start {n} days before expiry.|छूट एक्सपायरी से {n} दिन पहले शुरू होती है।|ರಿಯಾಯಿತಿ ಅವಧಿ ಮುಗಿಯುವ {n} ದಿನ ಮೊದಲು ಆರಂಭವಾಗುತ್ತದೆ.
+s.verySoon|That is very soon. Double-check the date on the pack.|यह बहुत जल्दी है। पैक पर तारीख दोबारा देख लें।|ಇದು ತುಂಬಾ ಹತ್ತಿರ. ಪ್ಯಾಕ್‌ನಲ್ಲಿರುವ ದಿನಾಂಕ ಮತ್ತೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ.
+s.noWeight|You didn’t enter the weight of one pack, so this item won’t count towards the kilograms saved in your impact numbers.|आपने एक पैक का वज़न नहीं डाला, इसलिए यह आइटम असर के आँकड़ों में बचाए गए किलो में नहीं गिना जाएगा।|ನೀವು ಒಂದು ಪ್ಯಾಕ್‌ನ ತೂಕ ನಮೂದಿಸಿಲ್ಲ, ಆದ್ದರಿಂದ ಈ ವಸ್ತು ಪರಿಣಾಮದ ಅಂಕಿಗಳಲ್ಲಿ ಉಳಿಸಿದ ಕಿಲೋಗಳಲ್ಲಿ ಲೆಕ್ಕಕ್ಕೆ ಬರುವುದಿಲ್ಲ.
+s.fix|Go back and fix|वापस जाकर ठीक करें|ಹಿಂದೆ ಹೋಗಿ ಸರಿಪಡಿಸಿ
+s.saveOk|Looks right, save|सही है, सेव करें|ಸರಿಯಾಗಿದೆ, ಉಳಿಸಿ
+s.csvTitle|Add many items at once|एक साथ कई आइटम जोड़ें|ಒಂದೇ ಬಾರಿ ಹಲವು ವಸ್ತುಗಳನ್ನು ಸೇರಿಸಿ
+s.csvFound|We found {n} row(s). Each row is added as a new delivery. Products you already have are matched by barcode or name.|हमें {n} पंक्ति मिली। हर पंक्ति नया माल बनकर जुड़ेगी। जो प्रोडक्ट पहले से हैं उन्हें बारकोड या नाम से मिलाया जाएगा।|ನಮಗೆ {n} ಸಾಲು ಸಿಕ್ಕಿತು. ಪ್ರತಿ ಸಾಲು ಹೊಸ ಸರಕಾಗಿ ಸೇರುತ್ತದೆ. ಈಗಾಗಲೇ ಇರುವ ಉತ್ಪನ್ನಗಳನ್ನು ಬಾರ್‌ಕೋಡ್ ಅಥವಾ ಹೆಸರಿನಿಂದ ಹೊಂದಿಸಲಾಗುತ್ತದೆ.
+s.adding|Adding…|जोड़ रहा है…|ಸೇರಿಸಲಾಗುತ್ತಿದೆ…
+s.addAll|Add them all|सब जोड़ें|ಎಲ್ಲವನ್ನೂ ಸೇರಿಸಿ
+scan.close|Close|बंद करें|ಮುಚ್ಚಿ
+scan.denied|The camera is blocked. Allow camera access in your browser settings, or go back and tap “Type it in”.|कैमरा बंद है। ब्राउज़र सेटिंग्स में कैमरा की अनुमति दें, या वापस जाकर “हाथ से लिखें” दबाएँ।|ಕ್ಯಾಮೆರಾ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ನೀಡಿ, ಅಥವಾ ಹಿಂದೆ ಹೋಗಿ “ಕೈಯಿಂದ ಟೈಪ್ ಮಾಡಿ” ಒತ್ತಿ.
+scan.nocam|No camera found. Go back and tap “Type it in” instead.|कैमरा नहीं मिला। वापस जाकर “हाथ से लिखें” दबाएँ।|ಕ್ಯಾಮೆರಾ ಸಿಗಲಿಲ್ಲ. ಹಿಂದೆ ಹೋಗಿ ಬದಲಿಗೆ “ಕೈಯಿಂದ ಟೈಪ್ ಮಾಡಿ” ಒತ್ತಿ.

@@ -1,0 +1,4 @@
+nf.title|Page not found|पेज नहीं मिला|ಪುಟ ಸಿಗಲಿಲ್ಲ
+nf.body|This address doesn’t exist. It may have moved, or the link may be wrong.|यह पता मौजूद नहीं है। हो सकता है यह हट गया हो, या लिंक गलत हो।|ಈ ವಿಳಾಸ ಇಲ್ಲ. ಇದು ಸ್ಥಳಾಂತರವಾಗಿರಬಹುದು ಅಥವಾ ಲಿಂಕ್ ತಪ್ಪಿರಬಹುದು.
+err.page.title|Something went wrong|कुछ गड़बड़ हो गई|ಏನೋ ತಪ್ಪಾಯಿತು
+err.page.body|We couldn’t show this page. Your data is safe. Please try again.|हम यह पेज नहीं दिखा पाए। आपका डेटा सुरक्षित है। कृपया फिर कोशिश करें।|ಈ ಪುಟವನ್ನು ತೋರಿಸಲಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಮಾಹಿತಿ ಸುರಕ್ಷಿತವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.

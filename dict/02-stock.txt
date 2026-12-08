@@ -1,0 +1,91 @@
+days.expired|Expired|एक्सपायर हो चुका|ಅವಧಿ ಮುಗಿದಿದೆ
+days.hours|{n} h left|{n} घंटे बाकी|{n} ಗಂಟೆ ಬಾಕಿ
+days.one|1 day left|1 दिन बाकी|1 ದಿನ ಬಾಕಿ
+days.many|{n} days left|{n} दिन बाकी|{n} ದಿನ ಬಾಕಿ
+st.Fresh|Fresh|ताज़ा|ತಾಜಾ
+st.Watch|Expiring soon|जल्द एक्सपायर होगा|ಶೀಘ್ರದಲ್ಲೇ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ
+st.Markdown|Discounted|छूट पर|ರಿಯಾಯಿತಿಯಲ್ಲಿ
+st.Critical|Last day|आखिरी दिन|ಕೊನೆಯ ದಿನ
+st.Expired|Expired|एक्सपायर हो चुका|ಅವಧಿ ಮುಗಿದಿದೆ
+hint.Watch|Price will drop soon|कीमत जल्द घटेगी|ಬೆಲೆ ಶೀಘ್ರದಲ್ಲೇ ಇಳಿಯುತ್ತದೆ
+hint.Markdown|Price has dropped. Check the shelf label|कीमत घट गई है। शेल्फ़ का लेबल जाँचें|ಬೆಲೆ ಇಳಿದಿದೆ. ಶೆಲ್ಫ್ ಲೇಬಲ್ ಪರಿಶೀಲಿಸಿ
+hint.Critical|Sell today or donate|आज बेचें या दान करें|ಇಂದೇ ಮಾರಿ ಅಥವಾ ದಾನ ಮಾಡಿ
+hint.Expired|Take off the shelf|शेल्फ़ से हटाएँ|ಶೆಲ್ಫ್‌ನಿಂದ ತೆಗೆಯಿರಿ
+f.All|Everything|सब कुछ|ಎಲ್ಲವೂ
+f.Urgent|Needs action|ध्यान चाहिए|ಕ್ರಮ ಬೇಕು
+d.welcome|Welcome|स्वागत है|ಸ್ವಾಗತ
+d.welcomeSub|Let’s get your first product in. It takes about a minute.|चलिए पहला प्रोडक्ट जोड़ें। इसमें करीब एक मिनट लगता है।|ನಿಮ್ಮ ಮೊದಲ ಉತ್ಪನ್ನವನ್ನು ಸೇರಿಸೋಣ. ಸುಮಾರು ಒಂದು ನಿಮಿಷ ಸಾಕು.
+d.step1t|Scan the barcode|बारकोड स्कैन करें|ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ
+d.step1d|Use your phone camera. No barcode? You can type the product in.|फ़ोन का कैमरा इस्तेमाल करें। बारकोड नहीं है? प्रोडक्ट हाथ से लिख सकते हैं।|ಫೋನ್ ಕ್ಯಾಮೆರಾ ಬಳಸಿ. ಬಾರ್‌ಕೋಡ್ ಇಲ್ಲವೇ? ಉತ್ಪನ್ನವನ್ನು ಕೈಯಿಂದ ಟೈಪ್ ಮಾಡಬಹುದು.
+d.step2t|Check the expiry date|एक्सपायरी तारीख जाँचें|ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಪರಿಶೀಲಿಸಿ
+d.step2d|The app reads it for you. Just confirm it matches the pack.|ऐप इसे पढ़ लेता है। बस देख लें कि पैक से मेल खाती है।|ಆ್ಯಪ್ ಅದನ್ನು ಓದುತ್ತದೆ. ಪ್ಯಾಕ್‌ನೊಂದಿಗೆ ಹೊಂದುತ್ತದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿ.
+d.step3t|Save|सेव करें|ಉಳಿಸಿ
+d.step3d|Prices drop automatically as the date gets close. You don’t have to do anything.|तारीख पास आने पर कीमतें अपने-आप घटती हैं। आपको कुछ नहीं करना है।|ದಿನಾಂಕ ಹತ್ತಿರವಾದಂತೆ ಬೆಲೆಗಳು ತಾನಾಗಿ ಇಳಿಯುತ್ತವೆ. ನೀವು ಏನೂ ಮಾಡಬೇಕಿಲ್ಲ.
+d.addFirst|Add my first product|मेरा पहला प्रोडक्ट जोड़ें|ನನ್ನ ಮೊದಲ ಉತ್ಪನ್ನ ಸೇರಿಸಿ
+d.today|Today|आज|ಇಂದು
+d.addNew|+ Add new stock|+ नया स्टॉक जोड़ें|+ ಹೊಸ ಸ್ಟಾಕ್ ಸೇರಿಸಿ
+d.todo|What to do now|अभी क्या करना है|ಈಗ ಏನು ಮಾಡಬೇಕು
+d.expiredTitle.one|1 item has expired|1 आइटम एक्सपायर हो गया है|1 ವಸ್ತುವಿನ ಅವಧಿ ಮುಗಿದಿದೆ
+d.expiredTitle.many|{n} items have expired|{n} आइटम एक्सपायर हो गए हैं|{n} ವಸ್ತುಗಳ ಅವಧಿ ಮುಗಿದಿದೆ
+d.expiredBody|Take them off the shelf now, then tap each one and record it as thrown away or donated.|इन्हें अभी शेल्फ़ से हटाएँ, फिर हर एक पर दबाकर “फेंका” या “दान किया” दर्ज करें।|ಇವನ್ನು ಈಗಲೇ ಶೆಲ್ಫ್‌ನಿಂದ ತೆಗೆಯಿರಿ, ನಂತರ ಪ್ರತಿಯೊಂದನ್ನು ಒತ್ತಿ “ಎಸೆಯಲಾಗಿದೆ” ಅಥವಾ “ದಾನ” ಎಂದು ದಾಖಲಿಸಿ.
+d.lastTitle.one|1 item expires today|1 आइटम आज एक्सपायर होगा|1 ವಸ್ತು ಇಂದು ಮುಗಿಯುತ್ತದೆ
+d.lastTitle.many|{n} items expire today|{n} आइटम आज एक्सपायर होंगे|{n} ವಸ್ತುಗಳು ಇಂದು ಮುಗಿಯುತ್ತವೆ
+d.lastBody|Sell them today at the lower price, or donate them.|इन्हें आज कम कीमत पर बेचें, या दान कर दें।|ಇವನ್ನು ಇಂದೇ ಕಡಿಮೆ ಬೆಲೆಗೆ ಮಾರಿ, ಅಥವಾ ದಾನ ಮಾಡಿ.
+d.cheaperTitle.one|1 item just got cheaper|1 आइटम अभी सस्ता हुआ है|1 ವಸ್ತು ಈಗಷ್ಟೇ ಅಗ್ಗವಾಯಿತು
+d.cheaperTitle.many|{n} items just got cheaper|{n} आइटम अभी सस्ते हुए हैं|{n} ವಸ್ತುಗಳು ಈಗಷ್ಟೇ ಅಗ್ಗವಾದವು
+d.cheaperBody|Update the price labels on the shelf so customers see the new price.|शेल्फ़ के प्राइस लेबल बदलें ताकि ग्राहकों को नई कीमत दिखे।|ಗ್ರಾಹಕರಿಗೆ ಹೊಸ ಬೆಲೆ ಕಾಣುವಂತೆ ಶೆಲ್ಫ್ ಬೆಲೆ ಲೇಬಲ್‌ಗಳನ್ನು ಬದಲಿಸಿ.
+d.show|Show me|दिखाएँ|ತೋರಿಸಿ
+d.printList|Print price list|कीमत सूची प्रिंट करें|ಬೆಲೆ ಪಟ್ಟಿ ಪ್ರಿಂಟ್ ಮಾಡಿ
+d.donateCta|Where to donate|कहाँ दान करें|ಎಲ್ಲಿ ದಾನ ಮಾಡಬೇಕು
+d.caught|You’re all caught up|सब कुछ ठीक है|ಎಲ್ಲವೂ ಸರಿಯಾಗಿದೆ
+d.caughtSub|Nothing needs attention right now. Got a delivery? Tap “Add new stock”.|अभी किसी चीज़ पर ध्यान देने की ज़रूरत नहीं। माल आया है? “नया स्टॉक जोड़ें” दबाएँ।|ಈಗ ಯಾವುದಕ್ಕೂ ಗಮನ ಬೇಕಿಲ್ಲ. ಹೊಸ ಸರಕು ಬಂದಿದೆಯೇ? “ಹೊಸ ಸ್ಟಾಕ್ ಸೇರಿಸಿ” ಒತ್ತಿ.
+d.onShelf|items on the shelf|शेल्फ़ पर आइटम|ಶೆಲ್ಫ್‌ನಲ್ಲಿರುವ ವಸ್ತುಗಳು
+d.needAction|need action|पर ध्यान दें|ಕ್ರಮ ಬೇಕು
+d.discountedNow|discounted now|अभी छूट पर|ಈಗ ರಿಯಾಯಿತಿಯಲ್ಲಿ
+d.yourStock|Your stock|आपका स्टॉक|ನಿಮ್ಮ ಸ್ಟಾಕ್
+d.stockSub|Closest to expiry first. Tap an item to record a sale, donation or discard.|एक्सपायरी के सबसे पास वाले पहले। बिक्री, दान या फेंकना दर्ज करने के लिए आइटम पर दबाएँ।|ಅವಧಿ ಮುಗಿಯಲು ಹತ್ತಿರವಿರುವುದು ಮೊದಲು. ಮಾರಾಟ, ದಾನ ಅಥವಾ ಎಸೆತ ದಾಖಲಿಸಲು ವಸ್ತುವನ್ನು ಒತ್ತಿ.
+d.search|Search by name, brand or barcode|नाम, ब्रांड या बारकोड से खोजें|ಹೆಸರು, ಬ್ರ್ಯಾಂಡ್ ಅಥವಾ ಬಾರ್‌ಕೋಡ್ ಮೂಲಕ ಹುಡುಕಿ
+d.allTypes|All types|सभी प्रकार|ಎಲ್ಲಾ ವಿಧಗಳು
+d.emptyShelf|Your shelf is empty|आपकी शेल्फ़ खाली है|ನಿಮ್ಮ ಶೆಲ್ಫ್ ಖಾಲಿಯಾಗಿದೆ
+d.emptyShelfSub|Add the items you have in stock and the app will track their expiry for you.|जो सामान स्टॉक में है उसे जोड़ें, ऐप उनकी एक्सपायरी पर नज़र रखेगा।|ಸ್ಟಾಕ್‌ನಲ್ಲಿರುವ ವಸ್ತುಗಳನ್ನು ಸೇರಿಸಿ, ಆ್ಯಪ್ ಅವುಗಳ ಅವಧಿಯನ್ನು ಗಮನಿಸುತ್ತದೆ.
+d.addNewPlain|Add new stock|नया स्टॉक जोड़ें|ಹೊಸ ಸ್ಟಾಕ್ ಸೇರಿಸಿ
+d.noMatch|Nothing matches|कुछ नहीं मिला|ಏನೂ ಹೊಂದಿಕೆಯಾಗಲಿಲ್ಲ
+d.noMatchSub|Try a different filter or search.|कोई दूसरा फ़िल्टर या खोज आज़माएँ।|ಬೇರೆ ಫಿಲ್ಟರ್ ಅಥವಾ ಹುಡುಕಾಟ ಪ್ರಯತ್ನಿಸಿ.
+d.showAll|Show everything|सब कुछ दिखाएँ|ಎಲ್ಲವನ್ನೂ ತೋರಿಸಿ
+d.left|{n} left|{n} बचे|{n} ಉಳಿದಿವೆ
+d.notForSale|Not for sale|बिक्री के लिए नहीं|ಮಾರಾಟಕ್ಕಿಲ್ಲ
+d.off|{p} off|{p} छूट|{p} ರಿಯಾಯಿತಿ
+sale.original|Original price|असली कीमत|ಮೂಲ ಬೆಲೆ
+sale.today|Price today|आज की कीमत|ಇಂದಿನ ಬೆಲೆ
+sale.expires|Expires|एक्सपायरी|ಅವಧಿ ಮುಗಿಯುವುದು
+sale.what|What happened to these items?|इन आइटम का क्या हुआ?|ಈ ವಸ್ತುಗಳಿಗೆ ಏನಾಯಿತು?
+sale.howMany|How many?|कितने?|ಎಷ್ಟು?
+sale.less|One less|एक कम|ಒಂದು ಕಡಿಮೆ
+sale.more|One more|एक ज़्यादा|ಒಂದು ಹೆಚ್ಚು
+sale.allN|All {n}|सभी {n}|ಎಲ್ಲಾ {n}
+sale.cantSell|Can’t sell expired items|एक्सपायर आइटम नहीं बेच सकते|ಅವಧಿ ಮುಗಿದ ವಸ್ತುಗಳನ್ನು ಮಾರಲಾಗದು
+sale.soldOne|Sold at {p} each|{p} प्रति पीस पर बिका|ಪ್ರತಿಯೊಂದಕ್ಕೆ {p}ಗೆ ಮಾರಾಟವಾಯಿತು
+sale.soldMany|Sold {q} at {p} each ({total})|{q} बिके, {p} प्रति पीस ({total})|{q} ಮಾರಾಟವಾದವು, ಪ್ರತಿಯೊಂದಕ್ಕೆ {p} ({total})
+sale.expiredNote|Expired food should be thrown away. Donate only if food safety rules allow it.|एक्सपायर खाना फेंक देना चाहिए। दान तभी करें जब खाद्य सुरक्षा नियम इजाज़त दें।|ಅವಧಿ ಮುಗಿದ ಆಹಾರವನ್ನು ಎಸೆಯಬೇಕು. ಆಹಾರ ಸುರಕ್ಷತಾ ನಿಯಮ ಅನುಮತಿಸಿದರೆ ಮಾತ್ರ ದಾನ ಮಾಡಿ.
+sale.note|This updates your stock and your impact numbers. Tapped the wrong one? You can undo it right after.|इससे आपका स्टॉक और असर के आँकड़े अपडेट होते हैं। गलत दब गया? तुरंत बाद वापस कर सकते हैं।|ಇದು ನಿಮ್ಮ ಸ್ಟಾಕ್ ಮತ್ತು ಪರಿಣಾಮದ ಅಂಕಿಗಳನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡುತ್ತದೆ. ತಪ್ಪಾಗಿ ಒತ್ತಿದ್ದೀರಾ? ತಕ್ಷಣ ರದ್ದುಮಾಡಬಹುದು.
+sale.recipient|If donating: who received it? (optional)|दान किया तो किसे दिया? (वैकल्पिक)|ದಾನ ಮಾಡಿದರೆ: ಯಾರಿಗೆ ಕೊಟ್ಟಿರಿ? (ಐಚ್ಛಿಕ)
+sale.recipientPh|Name of the NGO or person|NGO या व्यक्ति का नाम|NGO ಅಥವಾ ವ್ಯಕ್ತಿಯ ಹೆಸರು
+sale.expiredCant|Expired items can’t be sold.|एक्सपायर आइटम नहीं बेचे जा सकते।|ಅವಧಿ ಮುಗಿದ ವಸ್ತುಗಳನ್ನು ಮಾರಲಾಗದು.
+reason.donated|Donated|दान किया|ದಾನ ಮಾಡಿದ್ದು
+reason.donatedHelp|Gave it away|मुफ़्त दे दिया|ಉಚಿತವಾಗಿ ಕೊಟ್ಟಿದ್ದು
+reason.damaged|Damaged|खराब|ಹಾಳಾದದ್ದು
+reason.damagedHelp|Broken or spoiled|टूटा या सड़ा|ಒಡೆದ ಅಥವಾ ಕೆಟ್ಟದ್ದು
+reason.discarded|Thrown away|फेंका|ಎಸೆದದ್ದು
+reason.discardedHelp|Binned it|कचरे में डाला|ಕಸಕ್ಕೆ ಹಾಕಿದ್ದು
+done.sold|sold|बिके|ಮಾರಾಟವಾಯಿತು
+done.donated|donated|दान किए|ದಾನ ಮಾಡಲಾಯಿತು
+done.damaged|marked damaged|खराब दर्ज किए|ಹಾಳಾದ ಎಂದು ದಾಖಲಿಸಲಾಯಿತು
+done.discarded|thrown away|फेंके गए|ಎಸೆಯಲಾಯಿತು
+toast.queued|Saved on this phone, will upload when online|इस फ़ोन में सेव हुआ, इंटरनेट आने पर अपलोड होगा|ಈ ಫೋನ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ, ಇಂಟರ್ನೆಟ್ ಬಂದಾಗ ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತದೆ
+toast.undo|Undo|वापस करें|ರದ್ದುಮಾಡಿ
+toast.undoing|Undoing…|वापस हो रहा है…|ರದ್ದುಮಾಡಲಾಗುತ್ತಿದೆ…
+toast.undone|Undone. The items are back on your shelf.|वापस हो गया। आइटम फिर से आपकी शेल्फ़ पर हैं।|ರದ್ದಾಯಿತು. ವಸ್ತುಗಳು ಮತ್ತೆ ನಿಮ್ಮ ಶೆಲ್ಫ್‌ನಲ್ಲಿವೆ.
+toast.undoFail|Couldn’t undo. Please try again.|वापस नहीं हो सका। कृपया फिर कोशिश करें।|ರದ್ದುಮಾಡಲು ಆಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+toast.saveFail|Couldn’t save. Please try again.|सेव नहीं हो सका। कृपया फिर कोशिश करें।|ಉಳಿಸಲು ಆಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+undo.already|This was already undone or can no longer be changed.|यह पहले ही वापस हो चुका है या अब बदला नहीं जा सकता।|ಇದು ಈಗಾಗಲೇ ರದ್ದಾಗಿದೆ ಅಥವಾ ಇನ್ನು ಬದಲಿಸಲಾಗದು.
+notice.rejected|{n} saved sale(s) couldn’t be recorded ({items}). The stock probably changed meanwhile. Please check your stock.|{n} सेव की हुई बिक्री दर्ज नहीं हो सकी ({items})। शायद इस बीच स्टॉक बदल गया। कृपया अपना स्टॉक जाँचें।|{n} ಉಳಿಸಿದ ಮಾರಾಟ ದಾಖಲಾಗಲಿಲ್ಲ ({items}). ಈ ನಡುವೆ ಸ್ಟಾಕ್ ಬದಲಾಗಿರಬಹುದು. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಸ್ಟಾಕ್ ಪರಿಶೀಲಿಸಿ.

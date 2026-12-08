@@ -1,0 +1,62 @@
+p.title|Prices|कीमतें|ಬೆಲೆಗಳು
+p.sub|Prices change by themselves as dates get close. Tap an item to see why.|तारीख पास आने पर कीमतें अपने-आप बदलती हैं। वजह देखने के लिए आइटम पर दबाएँ।|ದಿನಾಂಕ ಹತ್ತಿರವಾದಂತೆ ಬೆಲೆಗಳು ತಾನಾಗಿ ಬದಲಾಗುತ್ತವೆ. ಕಾರಣ ನೋಡಲು ವಸ್ತುವನ್ನು ಒತ್ತಿ.
+p.print|Print price list|कीमत सूची प्रिंट करें|ಬೆಲೆ ಪಟ್ಟಿ ಪ್ರಿಂಟ್ ಮಾಡಿ
+p.search|Search by name or brand|नाम या ब्रांड से खोजें|ಹೆಸರು ಅಥವಾ ಬ್ರ್ಯಾಂಡ್ ಮೂಲಕ ಹುಡುಕಿ
+p.f.all|All items|सभी आइटम|ಎಲ್ಲಾ ವಸ್ತುಗಳು
+p.f.discounted|Discounted|छूट वाले|ರಿಯಾಯಿತಿ ಇರುವವು
+p.f.Watch|Expiring soon|जल्द एक्सपायर|ಶೀಘ್ರದಲ್ಲೇ ಮುಗಿಯುವವು
+p.f.Critical|Last day|आखिरी दिन|ಕೊನೆಯ ದಿನ
+p.sort|Sort by|क्रम|ವಿಂಗಡಣೆ
+p.sort.expiry|Expires soonest|सबसे पहले एक्सपायर|ಮೊದಲು ಮುಗಿಯುವುದು
+p.sort.discount|Biggest discount|सबसे ज़्यादा छूट|ಅತಿ ಹೆಚ್ಚು ರಿಯಾಯಿತಿ
+p.sort.low|Lowest price|सबसे कम कीमत|ಅತಿ ಕಡಿಮೆ ಬೆಲೆ
+p.sort.high|Highest price|सबसे ज़्यादा कीमत|ಅತಿ ಹೆಚ್ಚು ಬೆಲೆ
+p.sort.name|Name A to Z|नाम A से Z|ಹೆಸರು A ಯಿಂದ Z
+p.showing|Showing {n} of {m}|{m} में से {n} दिख रहे हैं|{m} ರಲ್ಲಿ {n} ತೋರಿಸಲಾಗುತ್ತಿದೆ
+p.clear|Clear filters|फ़िल्टर हटाएँ|ಫಿಲ್ಟರ್ ತೆಗೆಯಿರಿ
+p.more|Show {n} more|{n} और दिखाएँ|ಇನ್ನೂ {n} ತೋರಿಸಿ
+p.noneDiscTitle|Nothing is discounted right now|अभी कुछ भी छूट पर नहीं है|ಈಗ ಯಾವುದೂ ರಿಯಾಯಿತಿಯಲ್ಲಿಲ್ಲ
+p.noneDiscBody|Everything is selling at its full printed price. Discounts appear here as dates get close.|सब कुछ पूरी छपी कीमत पर बिक रहा है। तारीख पास आने पर छूट यहाँ दिखेगी।|ಎಲ್ಲವೂ ಮುದ್ರಿತ ಪೂರ್ಣ ಬೆಲೆಗೆ ಮಾರಾಟವಾಗುತ್ತಿದೆ. ದಿನಾಂಕ ಹತ್ತಿರವಾದಂತೆ ರಿಯಾಯಿತಿ ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ.
+p.noneAllTitle|No items to price yet|अभी कीमत तय करने के लिए कोई आइटम नहीं|ಬೆಲೆ ನಿಗದಿಪಡಿಸಲು ಇನ್ನೂ ಯಾವುದೇ ವಸ್ತು ಇಲ್ಲ
+p.noneAllBody|Add some stock and its prices will show up here.|कुछ स्टॉक जोड़ें, उसकी कीमतें यहाँ दिखेंगी।|ಸ್ವಲ್ಪ ಸ್ಟಾಕ್ ಸೇರಿಸಿ, ಅದರ ಬೆಲೆಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.
+p.noneFiltered|No items match these filters.|इन फ़िल्टर से कोई आइटम नहीं मिला।|ಈ ಫಿಲ್ಟರ್‌ಗಳಿಗೆ ಯಾವುದೇ ವಸ್ತು ಹೊಂದಿಕೆಯಾಗಲಿಲ್ಲ.
+p.th.item|Item|आइटम|ವಸ್ತು
+p.th.expires|Expires|एक्सपायरी|ಅವಧಿ ಮುಗಿಯುವುದು
+p.th.original|Original price|असली कीमत|ಮೂಲ ಬೆಲೆ
+p.th.today|Price today|आज की कीमत|ಇಂದಿನ ಬೆಲೆ
+p.chip.set|Price set by you|आपने कीमत तय की|ನೀವು ಬೆಲೆ ನಿಗದಿಪಡಿಸಿದ್ದೀರಿ
+p.chip.floor|Lowest price reached|सबसे कम कीमत तक पहुँचा|ಕನಿಷ್ಠ ಬೆಲೆ ತಲುಪಿದೆ
+p.chip.fresh|Cheaper than newer stock|नए स्टॉक से सस्ता|ಹೊಸ ಸ್ಟಾಕ್‌ಗಿಂತ ಅಗ್ಗ
+p.printTitle|{name} · Today’s deals|{name} · आज के ऑफ़र|{name} · ಇಂದಿನ ಆಫರ್‌ಗಳು
+p.printSub|Prices as of {when}. Buying close-to-date food helps reduce food waste.|{when} तक की कीमतें। तारीख के पास वाला खाना खरीदने से खाने की बर्बादी घटती है।|{when} ವರೆಗಿನ ಬೆಲೆಗಳು. ದಿನಾಂಕ ಹತ್ತಿರದ ಆಹಾರ ಖರೀದಿಸುವುದರಿಂದ ಆಹಾರ ವ್ಯರ್ಥ ಕಡಿಮೆಯಾಗುತ್ತದೆ.
+p.sh.today|Price today|आज की कीमत|ಇಂದಿನ ಬೆಲೆ
+p.sh.mrp|Original price (MRP)|असली कीमत (MRP)|ಮೂಲ ಬೆಲೆ (MRP)
+p.sh.rule|Discount from the rule|नियम से मिली छूट|ನಿಯಮದಿಂದ ಸಿಕ್ಕ ರಿಯಾಯಿತಿ
+p.sh.upTo|up to {p}|अधिकतम {p}|ಗರಿಷ್ಠ {p}
+p.sh.lowest|Lowest price you allow|आपकी तय सबसे कम कीमत|ನೀವು ನಿಗದಿಪಡಿಸಿದ ಕನಿಷ್ಠ ಬೆಲೆ
+p.sh.paid|what you paid|जो आपने दिया|ನೀವು ಕೊಟ್ಟ ಬೆಲೆ
+p.sh.bySet|set by you|आपने तय की|ನೀವು ನಿಗದಿಪಡಿಸಿದ್ದು
+p.sh.starts|discounting starts {n} days before expiry|छूट एक्सपायरी से {n} दिन पहले शुरू होती है|ರಿಯಾಯಿತಿ ಅವಧಿ ಮುಗಿಯುವ {n} ದಿನ ಮೊದಲು ಆರಂಭವಾಗುತ್ತದೆ
+p.hand.title|Set the price yourself|कीमत खुद तय करें|ಬೆಲೆಯನ್ನು ನೀವೇ ನಿಗದಿಪಡಿಸಿ
+p.hand.sub|Use this for a special offer. The automatic rule stops for this batch until you switch it back.|खास ऑफ़र के लिए इस्तेमाल करें। जब तक आप वापस नहीं बदलते, इस माल के लिए अपने-आप वाला नियम बंद रहेगा।|ವಿಶೇಷ ಆಫರ್‌ಗೆ ಇದನ್ನು ಬಳಸಿ. ನೀವು ಮತ್ತೆ ಬದಲಿಸುವವರೆಗೆ ಈ ಸರಕಿಗೆ ಸ್ವಯಂಚಾಲಿತ ನಿಯಮ ನಿಲ್ಲುತ್ತದೆ.
+p.hand.price|₹ price|₹ कीमत|₹ ಬೆಲೆ
+p.hand.why|Why? (required)|क्यों? (ज़रूरी)|ಏಕೆ? (ಕಡ್ಡಾಯ)
+p.hand.use|Use this price|यह कीमत लगाएँ|ಈ ಬೆಲೆ ಬಳಸಿ
+p.hand.auto|Go back to automatic|अपने-आप वाले पर लौटें|ಸ್ವಯಂಚಾಲಿತಕ್ಕೆ ಮರಳಿ
+p.floor.title|Lowest price I’ll accept|सबसे कम कीमत जो मैं लूँगा|ನಾನು ಒಪ್ಪುವ ಕನಿಷ್ಠ ಬೆಲೆ
+p.floor.sub|The price will never drop below this. If you leave it empty, the lowest price is what you paid for the item.|कीमत इससे नीचे कभी नहीं जाएगी। खाली छोड़ें तो सबसे कम कीमत वही होगी जो आपने आइटम के लिए दी थी।|ಬೆಲೆ ಇದಕ್ಕಿಂತ ಕೆಳಗೆ ಹೋಗುವುದಿಲ್ಲ. ಖಾಲಿ ಬಿಟ್ಟರೆ ನೀವು ವಸ್ತುವಿಗೆ ಕೊಟ್ಟ ಬೆಲೆಯೇ ಕನಿಷ್ಠ ಬೆಲೆ.
+p.floor.ph|What you paid: ₹{n}|जो आपने दिया: ₹{n}|ನೀವು ಕೊಟ್ಟದ್ದು: ₹{n}
+p.ownerOnly|Only the owner can change prices by hand.|कीमत हाथ से सिर्फ़ मालिक बदल सकता है।|ಬೆಲೆಯನ್ನು ಕೈಯಾರೆ ಮಾಲೀಕರು ಮಾತ್ರ ಬದಲಿಸಬಹುದು.
+p.errRange|The price must be more than ₹0 and not more than the original price ({mrp}).|कीमत ₹0 से ज़्यादा और असली कीमत ({mrp}) से ज़्यादा नहीं होनी चाहिए।|ಬೆಲೆ ₹0 ಗಿಂತ ಹೆಚ್ಚು ಮತ್ತು ಮೂಲ ಬೆಲೆ ({mrp}) ಗಿಂತ ಹೆಚ್ಚಿರಬಾರದು.
+p.errReason|Please write a short reason, for example “festival offer”. It is saved in the price history.|कृपया छोटा कारण लिखें, जैसे “त्योहार ऑफ़र”। यह कीमत के इतिहास में सेव होता है।|ದಯವಿಟ್ಟು ಚಿಕ್ಕ ಕಾರಣ ಬರೆಯಿರಿ, ಉದಾಹರಣೆಗೆ “ಹಬ್ಬದ ಆಫರ್”. ಇದು ಬೆಲೆ ಇತಿಹಾಸದಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.
+p.hist|How the price has changed|कीमत कैसे बदली|ಬೆಲೆ ಹೇಗೆ ಬದಲಾಗಿದೆ
+p.histNone|No changes yet.|अभी कोई बदलाव नहीं।|ಇನ್ನೂ ಯಾವುದೇ ಬದಲಾವಣೆ ಇಲ್ಲ.
+p.histHand|Set by you: {reason}|आपने तय की: {reason}|ನೀವು ನಿಗದಿಪಡಿಸಿದ್ದು: {reason}
+p.histAuto|Automatic|अपने-आप|ಸ್ವಯಂಚಾಲಿತ
+why.expired|This item has expired, so it can’t be sold.|यह आइटम एक्सपायर हो चुका है, इसलिए बेचा नहीं जा सकता।|ಈ ವಸ್ತುವಿನ ಅವಧಿ ಮುಗಿದಿದೆ, ಆದ್ದರಿಂದ ಮಾರಲಾಗದು.
+why.hand|You set this price by hand, so the automatic rule is switched off for this batch.|यह कीमत आपने हाथ से तय की है, इसलिए इस माल के लिए अपने-आप वाला नियम बंद है।|ಈ ಬೆಲೆಯನ್ನು ನೀವು ಕೈಯಾರೆ ನಿಗದಿಪಡಿಸಿದ್ದೀರಿ, ಆದ್ದರಿಂದ ಈ ಸರಕಿಗೆ ಸ್ವಯಂಚಾಲಿತ ನಿಯಮ ಆಫ್ ಆಗಿದೆ.
+why.floor|The rule wanted a lower price, but this is the lowest price you allow ({p}), so it stops here.|नियम इससे कम कीमत चाहता था, पर यह आपकी तय सबसे कम कीमत ({p}) है, इसलिए यहीं रुकता है।|ನಿಯಮ ಇನ್ನೂ ಕಡಿಮೆ ಬೆಲೆ ಬಯಸಿತ್ತು, ಆದರೆ ಇದು ನೀವು ಒಪ್ಪಿದ ಕನಿಷ್ಠ ಬೆಲೆ ({p}), ಆದ್ದರಿಂದ ಇಲ್ಲೇ ನಿಲ್ಲುತ್ತದೆ.
+why.fresh|Kept lower than the newer stock of the same product, so customers prefer to buy the older pack first.|उसी प्रोडक्ट के नए स्टॉक से कम रखी गई है, ताकि ग्राहक पहले पुराना पैक खरीदें।|ಅದೇ ಉತ್ಪನ್ನದ ಹೊಸ ಸ್ಟಾಕ್‌ಗಿಂತ ಕಡಿಮೆ ಇಡಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಗ್ರಾಹಕರು ಮೊದಲು ಹಳೆಯ ಪ್ಯಾಕ್ ಖರೀದಿಸುತ್ತಾರೆ.
+why.none|No discount yet. Discounting starts {n} days before expiry.|अभी छूट नहीं है। छूट एक्सपायरी से {n} दिन पहले शुरू होती है।|ಇನ್ನೂ ರಿಯಾಯಿತಿ ಇಲ್ಲ. ರಿಯಾಯಿತಿ ಅವಧಿ ಮುಗಿಯುವ {n} ದಿನ ಮೊದಲು ಆರಂಭವಾಗುತ್ತದೆ.
+why.soon|{p} off because it expires today or tomorrow. The closer to expiry, the bigger the discount, up to {max}.|{p} छूट क्योंकि यह आज या कल एक्सपायर होगा। एक्सपायरी जितनी पास, छूट उतनी ज़्यादा, अधिकतम {max} तक।|{p} ರಿಯಾಯಿತಿ ಏಕೆಂದರೆ ಇದು ಇಂದು ಅಥವಾ ನಾಳೆ ಮುಗಿಯುತ್ತದೆ. ಅವಧಿಗೆ ಹತ್ತಿರವಾದಷ್ಟು ರಿಯಾಯಿತಿ ಹೆಚ್ಚು, ಗರಿಷ್ಠ {max} ವರೆಗೆ.
+why.days|{p} off because it has {d} days left. The closer to expiry, the bigger the discount, up to {max}.|{p} छूट क्योंकि इसमें {d} दिन बाकी हैं। एक्सपायरी जितनी पास, छूट उतनी ज़्यादा, अधिकतम {max} तक।|{p} ರಿಯಾಯಿತಿ ಏಕೆಂದರೆ {d} ದಿನ ಬಾಕಿ ಇದೆ. ಅವಧಿಗೆ ಹತ್ತಿರವಾದಷ್ಟು ರಿಯಾಯಿತಿ ಹೆಚ್ಚು, ಗರಿಷ್ಠ {max} ವರೆಗೆ.

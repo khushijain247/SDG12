@@ -1,0 +1,7 @@
+cat.Dairy|Dairy|डेयरी|ಹಾಲು ಉತ್ಪನ್ನಗಳು
+cat.Bakery|Bakery|बेकरी|ಬೇಕರಿ
+cat.Fresh produce|Fresh produce|ताज़ी सब्ज़ी-फल|ತಾಜಾ ತರಕಾರಿ-ಹಣ್ಣು
+cat.Packaged snacks|Packaged snacks|पैकेट वाले स्नैक्स|ಪ್ಯಾಕೆಟ್ ತಿಂಡಿಗಳು
+cat.Beverages|Beverages|पेय पदार्थ|ಪಾನೀಯಗಳು
+cat.Dry staples|Dry staples|सूखा राशन|ಒಣ ಪದಾರ್ಥಗಳು
+cat.Canned goods|Canned goods|डिब्बाबंद सामान|ಡಬ್ಬಿ ಆಹಾರ
